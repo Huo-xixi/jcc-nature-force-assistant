@@ -1,0 +1,814 @@
+{
+  "exported_at": "2026-12-17T11:52:39.264Z",
+  "reviewer": "潘熠",
+  "video": "金铲铲之战(16).mp4",
+  "prep_frames": 40,
+  "summary": {
+    "shop_v2_40prep": {
+      "total": 129,
+      "labeled": 128,
+      "correct": 128,
+      "wrong": 0,
+      "empty": 0
+    },
+    "shop_v3_28gated": {
+      "total": 91,
+      "labeled": 90,
+      "correct": 90,
+      "wrong": 0,
+      "empty": 0
+    },
+    "equipment_v2_40prep": {
+      "total": 66,
+      "labeled": 66,
+      "correct": 59,
+      "wrong": 7,
+      "empty": 0
+    },
+    "equipment_v3_28gated": {
+      "total": 66,
+      "labeled": 66,
+      "correct": 59,
+      "wrong": 7,
+      "empty": 0
+    }
+  },
+  "annotations": {
+    "shop_f001_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f001_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f001_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f001_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f002_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f002_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f003_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f003_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f003_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f003_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f002_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f002_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f016_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f016_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f016_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f016_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f017_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f017_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f018_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f017_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f017_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f024_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f024_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f018_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f018_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f024_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f024_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f026_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f026_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f027_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f035_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f027_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f035_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f035_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f027_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f026_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f035_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f027_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f026_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f026_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f027_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f039_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f039_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f041_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f041_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f040_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f042_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f040_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f042_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f040_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f042_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f052_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f041_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f054_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f054_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f052_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f052_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f052_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f052_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f054_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f054_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f054_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f055_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f055_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f055_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f064_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f064_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f063_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f063_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f063_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f055_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f064_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f075_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f075_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f075_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f075_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f076_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f077_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f078_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f084_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f077_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f076_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f076_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f076_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f076_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f077_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f077_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f077_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f078_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f078_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f084_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f084_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f084_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f078_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f078_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f085_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f085_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f085_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f085_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f086_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f086_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f094_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f087_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f087_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f087_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f087_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f086_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f094_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f094_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f099_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f099_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f099_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f099_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f108_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f108_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f101_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f101_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f101_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f101_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f108_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f109_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f109_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f109_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f110_s0": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f110_s1": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f110_s4": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f110_s3": {
+      "status": "correct",
+      "note": ""
+    },
+    "shop_f110_s2": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f001_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f001_01": {
+      "status": "wrong",
+      "note": "次级复制器"
+    },
+    "eq_f001_03": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f002_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f002_01": {
+      "status": "wrong",
+      "note": "次级复制器"
+    },
+    "eq_f002_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f015_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f003_03": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f003_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f003_01": {
+      "status": "wrong",
+      "note": "次级复制器"
+    },
+    "eq_f003_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f002_04": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f015_01": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f015_03": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f015_05": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f016_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f016_01": {
+      "status": "wrong",
+      "note": "次级复制器"
+    },
+    "eq_f016_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f018_01": {
+      "status": "wrong",
+      "note": "次级复制器"
+    },
+    "eq_f017_01": {
+      "status": "wrong",
+      "note": "次级复制器"
+    },
+    "eq_f016_04": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f017_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f017_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f018_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f018_03": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f018_04": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f025_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f025_01": {
+      "status": "wrong",
+      "note": "次级复制器"
+    },
+    "eq_f025_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f026_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f054_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f053_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f053_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f027_01": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f027_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f026_01": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f054_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f055_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f055_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f062_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f062_01": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f062_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f064_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f064_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f062_03": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f063_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f063_01": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f063_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f087_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f086_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f099_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f101_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f100_05": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f100_03": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f100_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f078_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f064_04": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f064_03": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f099_03": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f099_04": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f110_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f110_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f109_02": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f109_00": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f101_04": {
+      "status": "correct",
+      "note": ""
+    },
+    "eq_f101_03": {
+      "status": "correct",
+      "note": ""
+    }
+  }
+}

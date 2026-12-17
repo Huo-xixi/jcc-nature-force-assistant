@@ -1,0 +1,524 @@
+{
+  "total_lineups": 38,
+  "base_10_count": 10,
+  "extra_28_count": 28,
+  "auto_issue_lineup_count": 25,
+  "auto_issues": [
+    {
+      "idx": 11,
+      "id": "dataj_18_4_extra_100",
+      "name": "重装女警",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:2510(凯特琳)",
+        "champ_only_in_shop_manifest_not_champions_json:4510(希维尔)",
+        "champ_only_in_shop_manifest_not_champions_json:2504(伊莉丝)",
+        "champ_only_in_shop_manifest_not_champions_json:3508(崔丝塔娜)"
+      ]
+    },
+    {
+      "idx": 12,
+      "id": "dataj_18_4_extra_101",
+      "name": "护卫蛇女",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:3511(卡西奥佩娅)",
+        "champ_only_in_shop_manifest_not_champions_json:3515(拉莫斯)"
+      ]
+    },
+    {
+      "idx": 13,
+      "id": "dataj_18_4_extra_102",
+      "name": "黑豹轮",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:4510(希维尔)",
+        "champ_only_in_shop_manifest_not_champions_json:4507(奈德丽)",
+        "champ_only_in_shop_manifest_not_champions_json:4504(墨菲特)",
+        "champ_only_in_shop_manifest_not_champions_json:3512(克格莫)"
+      ]
+    },
+    {
+      "idx": 14,
+      "id": "dataj_18_4_extra_103",
+      "name": "螳螂蛇女",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:3511(卡西奥佩娅)",
+        "champ_only_in_shop_manifest_not_champions_json:3515(拉莫斯)",
+        "champ_only_in_shop_manifest_not_champions_json:4511(阿狸)"
+      ]
+    },
+    {
+      "idx": 15,
+      "id": "dataj_18_4_extra_106",
+      "name": "主宰女警",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:2510(凯特琳)",
+        "champ_only_in_shop_manifest_not_champions_json:4510(希维尔)",
+        "champ_only_in_shop_manifest_not_champions_json:3508(崔丝塔娜)"
+      ]
+    },
+    {
+      "idx": 16,
+      "id": "dataj_18_4_extra_108",
+      "name": "护卫豹轮",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:4510(希维尔)",
+        "champ_only_in_shop_manifest_not_champions_json:4507(奈德丽)",
+        "champ_only_in_shop_manifest_not_champions_json:5454(艾希)",
+        "champ_only_in_shop_manifest_not_champions_json:3512(克格莫)"
+      ]
+    },
+    {
+      "idx": 17,
+      "id": "dataj_18_4_extra_109",
+      "name": "皎月螳螂",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:2504(伊莉丝)",
+        "champ_only_in_shop_manifest_not_champions_json:3512(克格莫)"
+      ]
+    },
+    {
+      "idx": 18,
+      "id": "dataj_18_4_extra_111",
+      "name": "神谕狐狸",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:4511(阿狸)",
+        "champ_only_in_shop_manifest_not_champions_json:4501(莫甘娜)",
+        "champ_only_in_shop_manifest_not_champions_json:4505(瑟提)",
+        "champ_only_in_shop_manifest_not_champions_json:3512(克格莫)",
+        "champ_only_in_shop_manifest_not_champions_json:1510(卡尔玛)"
+      ]
+    },
+    {
+      "idx": 19,
+      "id": "dataj_18_4_extra_112",
+      "name": "地狱火95",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:4510(希维尔)",
+        "champ_only_in_shop_manifest_not_champions_json:5454(艾希)"
+      ]
+    },
+    {
+      "idx": 22,
+      "id": "dataj_18_4_extra_117",
+      "name": "6主宰Flex",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:4512(婕拉)",
+        "champ_only_in_shop_manifest_not_champions_json:4507(奈德丽)"
+      ]
+    },
+    {
+      "idx": 23,
+      "id": "dataj_18_4_extra_119",
+      "name": "神谕大嘴",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:3512(克格莫)",
+        "champ_only_in_shop_manifest_not_champions_json:4501(莫甘娜)",
+        "champ_only_in_shop_manifest_not_champions_json:2514(提莫)"
+      ]
+    },
+    {
+      "idx": 24,
+      "id": "dataj_18_4_extra_120",
+      "name": "黑暗仪式蜘蛛",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:2504(伊莉丝)",
+        "champ_only_in_shop_manifest_not_champions_json:4501(莫甘娜)",
+        "champ_only_in_shop_manifest_not_champions_json:3511(卡西奥佩娅)"
+      ]
+    },
+    {
+      "idx": 25,
+      "id": "dataj_18_4_extra_121",
+      "name": "赌沙皇",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:3510(阿兹尔)",
+        "champ_only_in_shop_manifest_not_champions_json:4512(婕拉)",
+        "champ_only_in_shop_manifest_not_champions_json:3515(拉莫斯)",
+        "champ_only_in_shop_manifest_not_champions_json:2514(提莫)",
+        "champ_only_in_shop_manifest_not_champions_json:1512(维迦)"
+      ]
+    },
+    {
+      "idx": 26,
+      "id": "dataj_18_4_extra_122",
+      "name": "赌小法",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:1512(维迦)",
+        "champ_only_in_shop_manifest_not_champions_json:4511(阿狸)",
+        "champ_only_in_shop_manifest_not_champions_json:3511(卡西奥佩娅)"
+      ]
+    },
+    {
+      "idx": 27,
+      "id": "dataj_18_4_extra_83",
+      "name": "重装豹女",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:4507(奈德丽)",
+        "champ_only_in_shop_manifest_not_champions_json:4501(莫甘娜)",
+        "champ_only_in_shop_manifest_not_champions_json:3512(克格莫)"
+      ]
+    },
+    {
+      "idx": 28,
+      "id": "dataj_18_4_extra_84",
+      "name": "莲华阿狸",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:4511(阿狸)",
+        "champ_only_in_shop_manifest_not_champions_json:4510(希维尔)",
+        "champ_only_in_shop_manifest_not_champions_json:5454(艾希)",
+        "champ_only_in_shop_manifest_not_champions_json:4505(瑟提)",
+        "champ_only_in_shop_manifest_not_champions_json:4512(婕拉)",
+        "champ_only_in_shop_manifest_not_champions_json:2505(约里克)",
+        "champ_only_in_shop_manifest_not_champions_json:1510(卡尔玛)"
+      ]
+    },
+    {
+      "idx": 29,
+      "id": "dataj_18_4_extra_85",
+      "name": "裁决芸阿娜",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:2509(芸阿娜)",
+        "champ_only_in_shop_manifest_not_champions_json:4505(瑟提)",
+        "champ_only_in_shop_manifest_not_champions_json:4511(阿狸)",
+        "champ_only_in_shop_manifest_not_champions_json:3510(阿兹尔)"
+      ]
+    },
+    {
+      "idx": 30,
+      "id": "dataj_18_4_extra_86",
+      "name": "剑圣大嘴",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:3507(易)",
+        "champ_only_in_shop_manifest_not_champions_json:3512(克格莫)",
+        "champ_only_in_shop_manifest_not_champions_json:4507(奈德丽)",
+        "champ_only_in_shop_manifest_not_champions_json:4505(瑟提)",
+        "champ_only_in_shop_manifest_not_champions_json:2505(约里克)"
+      ]
+    },
+    {
+      "idx": 31,
+      "id": "dataj_18_4_extra_90",
+      "name": "裁决奶妈",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:4512(婕拉)",
+        "champ_only_in_shop_manifest_not_champions_json:4504(墨菲特)",
+        "champ_only_in_shop_manifest_not_champions_json:3510(阿兹尔)",
+        "champ_only_in_shop_manifest_not_champions_json:2505(约里克)"
+      ]
+    },
+    {
+      "idx": 33,
+      "id": "dataj_18_4_extra_93",
+      "name": "世纪和解",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:3504(雷恩加尔)"
+      ]
+    },
+    {
+      "idx": 34,
+      "id": "dataj_18_4_extra_94",
+      "name": "召唤双鸡",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:3510(阿兹尔)",
+        "champ_only_in_shop_manifest_not_champions_json:4512(婕拉)",
+        "champ_only_in_shop_manifest_not_champions_json:2505(约里克)"
+      ]
+    },
+    {
+      "idx": 35,
+      "id": "dataj_18_4_extra_95",
+      "name": "月男Flex",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:4512(婕拉)",
+        "champ_only_in_shop_manifest_not_champions_json:4504(墨菲特)"
+      ]
+    },
+    {
+      "idx": 36,
+      "id": "dataj_18_4_extra_96",
+      "name": "召唤鸡哥",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:4505(瑟提)",
+        "champ_only_in_shop_manifest_not_champions_json:4512(婕拉)",
+        "champ_only_in_shop_manifest_not_champions_json:2505(约里克)"
+      ]
+    },
+    {
+      "idx": 37,
+      "id": "dataj_18_4_extra_97",
+      "name": "花仙狮子狗",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:3504(雷恩加尔)",
+        "champ_only_in_shop_manifest_not_champions_json:3508(崔丝塔娜)",
+        "champ_only_in_shop_manifest_not_champions_json:3515(拉莫斯)",
+        "champ_only_in_shop_manifest_not_champions_json:4510(希维尔)",
+        "champ_only_in_shop_manifest_not_champions_json:1503(可酷伯)"
+      ]
+    },
+    {
+      "idx": 38,
+      "id": "dataj_18_4_extra_98",
+      "name": "花仙小炮",
+      "source": "extra_28",
+      "issues": [
+        "champ_only_in_shop_manifest_not_champions_json:3508(崔丝塔娜)",
+        "champ_only_in_shop_manifest_not_champions_json:3515(拉莫斯)",
+        "champ_only_in_shop_manifest_not_champions_json:4510(希维尔)",
+        "champ_only_in_shop_manifest_not_champions_json:1503(可酷伯)"
+      ]
+    }
+  ],
+  "unmapped_equipment_lineup_count": 24,
+  "unmapped_equipment_details": [
+    {
+      "idx": 11,
+      "id": "dataj_18_4_extra_100",
+      "name": "重装女警",
+      "unmapped_equipment": [
+        "薄暮法袍"
+      ]
+    },
+    {
+      "idx": 12,
+      "id": "dataj_18_4_extra_101",
+      "name": "护卫蛇女",
+      "unmapped_equipment": [
+        "虚空之杖"
+      ]
+    },
+    {
+      "idx": 13,
+      "id": "dataj_18_4_extra_102",
+      "name": "黑豹轮",
+      "unmapped_equipment": [
+        "强袭者的链枷"
+      ]
+    },
+    {
+      "idx": 14,
+      "id": "dataj_18_4_extra_103",
+      "name": "螳螂蛇女",
+      "unmapped_equipment": [
+        "班克斯的魔法帽",
+        "虚空之杖"
+      ]
+    },
+    {
+      "idx": 16,
+      "id": "dataj_18_4_extra_108",
+      "name": "护卫豹轮",
+      "unmapped_equipment": [
+        "强袭者的链枷"
+      ]
+    },
+    {
+      "idx": 18,
+      "id": "dataj_18_4_extra_111",
+      "name": "神谕狐狸",
+      "unmapped_equipment": [
+        "班克斯的魔法帽",
+        "神谕纹章",
+        "虚空之杖"
+      ]
+    },
+    {
+      "idx": 19,
+      "id": "dataj_18_4_extra_112",
+      "name": "地狱火95",
+      "unmapped_equipment": [
+        "冕卫",
+        "地狱火纹章",
+        "班克斯的魔法帽"
+      ]
+    },
+    {
+      "idx": 21,
+      "id": "dataj_18_4_extra_114",
+      "name": "5迅射月男",
+      "unmapped_equipment": [
+        "薄暮法袍",
+        "迅捷射手纹章",
+        "适应性头盔"
+      ]
+    },
+    {
+      "idx": 22,
+      "id": "dataj_18_4_extra_117",
+      "name": "6主宰Flex",
+      "unmapped_equipment": [
+        "冕卫",
+        "海克斯科技枪刃",
+        "虚空之杖"
+      ]
+    },
+    {
+      "idx": 23,
+      "id": "dataj_18_4_extra_119",
+      "name": "神谕大嘴",
+      "unmapped_equipment": [
+        "海克斯科技枪刃",
+        "薄暮法袍"
+      ]
+    },
+    {
+      "idx": 24,
+      "id": "dataj_18_4_extra_120",
+      "name": "黑暗仪式蜘蛛",
+      "unmapped_equipment": [
+        "海克斯科技枪刃",
+        "虚空之杖"
+      ]
+    },
+    {
+      "idx": 25,
+      "id": "dataj_18_4_extra_121",
+      "name": "赌沙皇",
+      "unmapped_equipment": [
+        "海克斯科技枪刃",
+        "班克斯的魔法帽",
+        "虚空之杖"
+      ]
+    },
+    {
+      "idx": 26,
+      "id": "dataj_18_4_extra_122",
+      "name": "赌小法",
+      "unmapped_equipment": [
+        "冕卫",
+        "海克斯科技枪刃",
+        "蓝霸符",
+        "虚空之杖"
+      ]
+    },
+    {
+      "idx": 27,
+      "id": "dataj_18_4_extra_83",
+      "name": "重装豹女",
+      "unmapped_equipment": [
+        "班克斯的魔法帽",
+        "蓝霸符",
+        "虚空之杖"
+      ]
+    },
+    {
+      "idx": 28,
+      "id": "dataj_18_4_extra_84",
+      "name": "莲华阿狸",
+      "unmapped_equipment": [
+        "虚空之杖"
+      ]
+    },
+    {
+      "idx": 29,
+      "id": "dataj_18_4_extra_85",
+      "name": "裁决芸阿娜",
+      "unmapped_equipment": [
+        "强袭者的链枷",
+        "薄暮法袍"
+      ]
+    },
+    {
+      "idx": 31,
+      "id": "dataj_18_4_extra_90",
+      "name": "裁决奶妈",
+      "unmapped_equipment": [
+        "班克斯的魔法帽",
+        "虚空之杖",
+        "裁决使纹章"
+      ]
+    },
+    {
+      "idx": 32,
+      "id": "dataj_18_4_extra_91",
+      "name": "永森95",
+      "unmapped_equipment": [
+        "强袭者的链枷",
+        "薄暮法袍"
+      ]
+    },
+    {
+      "idx": 33,
+      "id": "dataj_18_4_extra_93",
+      "name": "世纪和解",
+      "unmapped_equipment": [
+        "班克斯的魔法帽",
+        "薄暮法袍"
+      ]
+    },
+    {
+      "idx": 34,
+      "id": "dataj_18_4_extra_94",
+      "name": "召唤双鸡",
+      "unmapped_equipment": [
+        "班克斯的魔法帽",
+        "虚空之杖",
+        "阿尔法印记"
+      ]
+    },
+    {
+      "idx": 35,
+      "id": "dataj_18_4_extra_95",
+      "name": "月男Flex",
+      "unmapped_equipment": [
+        "薄暮法袍",
+        "虚空之杖"
+      ]
+    },
+    {
+      "idx": 36,
+      "id": "dataj_18_4_extra_96",
+      "name": "召唤鸡哥",
+      "unmapped_equipment": [
+        "薄暮法袍"
+      ]
+    },
+    {
+      "idx": 37,
+      "id": "dataj_18_4_extra_97",
+      "name": "花仙狮子狗",
+      "unmapped_equipment": [
+        "海克斯科技枪刃",
+        "花仙子纹章"
+      ]
+    },
+    {
+      "idx": 38,
+      "id": "dataj_18_4_extra_98",
+      "name": "花仙小炮",
+      "unmapped_equipment": [
+        "海克斯科技枪刃"
+      ]
+    }
+  ],
+  "verification_status_counts": {
+    "verified": 10,
+    "source_snapshot_id_checked": 28
+  },
+  "collected_at_counts": {
+    "2026-10-19": 10,
+    "2026-12-02": 28
+  }
+}

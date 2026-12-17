@@ -1,0 +1,163 @@
+{
+  "exported_at": "2026-12-17T11:55:54.748Z",
+  "reviewer": "潘熠",
+  "total_lineups": 38,
+  "sampled_checked_count": 38,
+  "ok_count": 38,
+  "error_count": 0,
+  "error_details": [],
+  "per_lineup": {
+    "dataj_99_rift_monsters_bird": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_87_warwick": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_88_forest_kayle": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_89_dragon_95": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_104_rift_red": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_105_forest_aphelios": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_107_rift_blue": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_110_varus": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_115_akali_camille": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_116_khazix": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_100": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_101": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_102": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_103": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_106": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_108": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_109": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_111": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_112": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_113": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_114": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_117": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_119": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_120": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_121": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_122": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_83": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_84": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_85": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_86": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_90": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_91": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_93": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_94": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_95": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_96": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_97": {
+      "status": "ok",
+      "note": ""
+    },
+    "dataj_18_4_extra_98": {
+      "status": "ok",
+      "note": ""
+    }
+  }
+}
