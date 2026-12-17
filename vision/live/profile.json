@@ -1,0 +1,8 @@
+{
+  "size": [1920, 1080],
+  "board": [350, 300, 1560, 715],
+  "bench": [400, 715, 1490, 815],
+  "equipment": {"origin": [23, 121], "slot": 64, "pitch": 78, "cols": 1, "rows": 8, "pad": 7},
+  "calibration_status": "proposed_requires_live_confirmation",
+  "season": "S18 自然之力"
+}

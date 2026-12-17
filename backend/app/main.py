@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from .schemas.domain import RecommendationRequest, RecommendationResult, VisionRecognitionRequest
 from .services.data_repository import JsonDataRepository
 from .services.recommendation import RecommendationService
-from .services.vision import recognize_one_cost_base64
+from .services.vision import recognize_shop_base64, shop_catalog
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -43,6 +43,17 @@ def recommendations(request: RecommendationRequest) -> list[dict]:
     return service.recommend(request.champion_ids, request.item_ids, request.top_k)
 
 
-@app.post("/api/v1/vision/recognize-one-cost")
-def recognize_one_cost(request: VisionRecognitionRequest) -> dict:
-    return recognize_one_cost_base64(request.image_base64, request.filename)
+@app.get("/api/v1/vision/shop-catalog")
+def vision_shop_catalog() -> dict:
+    return shop_catalog()
+
+
+@app.post("/api/v1/vision/recognize-shop")
+def recognize_shop(request: VisionRecognitionRequest) -> dict:
+    return recognize_shop_base64(request.image_base64, request.filename)
+
+
+@app.post("/api/v1/vision/recognize-one-cost", deprecated=True)
+def recognize_one_cost_compatibility(request: VisionRecognitionRequest) -> dict:
+    """Compatibility alias; response is the full schema-v2 shop result."""
+    return recognize_shop_base64(request.image_base64, request.filename)

@@ -1,0 +1,129 @@
+{
+  "experiment_1_high_sample_20heroes_5fold_cv": {
+    "num_heroes": 20,
+    "total_samples": 721,
+    "distinct_sources": 483,
+    "cosine_1nn": {
+      "top1_acc": 0.9903,
+      "cov_at_100p": 710,
+      "strict_named": 706,
+      "strict_correct": 706
+    },
+    "cosine_centroid": {
+      "top1_acc": 0.9792,
+      "cov_at_100p": 698
+    },
+    "balanced_linear_wd1e3": {
+      "top1_acc": 0.9875,
+      "cov_at_100p": 703
+    },
+    "lightweight_mlp": {
+      "top1_acc": 0.9903,
+      "cov_at_100p": 712
+    }
+  },
+  "experiment_2_full_open_set_hybrid_classifier": {
+    "v5_before_28cls": {
+      "num_classes": 28,
+      "train_vectors": 2390,
+      "calibrated_thresholds": {
+        "softmax_prob": 0.65,
+        "cosine_sim": 0.9
+      },
+      "old_calibration": {
+        "total": 152,
+        "in_library": 92,
+        "named": 90,
+        "correct": 90,
+        "errors": 0,
+        "errors_in_lib": 0,
+        "errors_out_of_lib": 0,
+        "output_rate": 0.5921,
+        "precision": 1.0
+      },
+      "old_evaluation": {
+        "total": 208,
+        "in_library": 116,
+        "named": 111,
+        "correct": 111,
+        "errors": 0,
+        "errors_in_lib": 0,
+        "errors_out_of_lib": 0,
+        "output_rate": 0.5337,
+        "precision": 1.0
+      },
+      "combined_correct": 201,
+      "combined_errors": 0
+    },
+    "full_v2_after_38cls": {
+      "num_classes": 38,
+      "train_vectors": 2738,
+      "calibrated_thresholds": {
+        "softmax_prob": 0.51,
+        "cosine_sim": 0.88
+      },
+      "old_calibration": {
+        "total": 152,
+        "in_library": 99,
+        "named": 97,
+        "correct": 97,
+        "errors": 0,
+        "errors_in_lib": 0,
+        "errors_out_of_lib": 0,
+        "output_rate": 0.6382,
+        "precision": 1.0
+      },
+      "old_evaluation": {
+        "total": 208,
+        "in_library": 129,
+        "named": 114,
+        "correct": 114,
+        "errors": 0,
+        "errors_in_lib": 0,
+        "errors_out_of_lib": 0,
+        "output_rate": 0.5481,
+        "precision": 1.0
+      },
+      "combined_correct": 211,
+      "combined_errors": 0
+    }
+  },
+  "ppt_slide7_cosine_1nn_baseline": {
+    "calibration": {
+      "baseline": {
+        "total": 151,
+        "named": 90,
+        "correct": 90,
+        "errors": 0,
+        "output_rate": 0.5960264900662252,
+        "named_precision": 1.0
+      },
+      "expanded": {
+        "total": 151,
+        "named": 75,
+        "correct": 75,
+        "errors": 0,
+        "output_rate": 0.4966887417218543,
+        "named_precision": 1.0
+      }
+    },
+    "evaluation": {
+      "baseline": {
+        "total": 203,
+        "named": 111,
+        "correct": 111,
+        "errors": 0,
+        "output_rate": 0.5467980295566502,
+        "named_precision": 1.0
+      },
+      "expanded": {
+        "total": 203,
+        "named": 122,
+        "correct": 122,
+        "errors": 0,
+        "output_rate": 0.6009852216748769,
+        "named_precision": 1.0
+      }
+    }
+  }
+}

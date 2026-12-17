@@ -1,0 +1,400 @@
+{
+  "note": "同清单严格四行对照；152/208 含 G0061 冲突组 6 条塔里克样本（校准 1 条、开发 5 条），151/203 为剔除 G0061 后清单。门限均在旧校准集标定，旧开发集为已观察开发集回归，非独立新对局盲测准确率。",
+  "exported_v2_weight_repro_max_abs_diff": 0.0,
+  "g0061_diff_samples": {
+    "calibration_only_in_152": [
+      {
+        "crop_id": "75b6be89fef7d831faa6_003",
+        "hero_name": "塔里克"
+      }
+    ],
+    "evaluation_only_in_208": [
+      {
+        "crop_id": "1db71f306a87a5216c6f_002",
+        "hero_name": "塔里克"
+      },
+      {
+        "crop_id": "4630dff908fb3b88cfbe_001",
+        "hero_name": "塔里克"
+      },
+      {
+        "crop_id": "1b13444c058403963d11_002",
+        "hero_name": "塔里克"
+      },
+      {
+        "crop_id": "a6b857064c0d5f798da3_006",
+        "hero_name": "塔里克"
+      },
+      {
+        "crop_id": "70991aa64a0bb07c2563_001",
+        "hero_name": "塔里克"
+      }
+    ]
+  },
+  "same_list_152_208": {
+    "manifest_tag": "fixed_152_208_full",
+    "calibration_size": 152,
+    "evaluation_size": 208,
+    "rows": [
+      {
+        "row": "1_before_28cls_cosine_1nn",
+        "label": "扩库前 · 余弦 1-NN（28类）",
+        "threshold": {
+          "score": 0.85,
+          "margin": 0.1,
+          "support": 0.85
+        },
+        "calibration": {
+          "total": 152,
+          "in_library": 92,
+          "named": 90,
+          "correct": 90,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.5921,
+          "output_rate": 0.5921,
+          "precision": 1.0,
+          "error_cases": []
+        },
+        "evaluation": {
+          "total": 208,
+          "in_library": 116,
+          "named": 112,
+          "correct": 111,
+          "errors": 1,
+          "errors_in_lib": 1,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.5337,
+          "output_rate": 0.5385,
+          "precision": 0.9911,
+          "error_cases": [
+            {
+              "crop_id": "70991aa64a0bb07c2563_001",
+              "true_hero_id": "5451",
+              "true_hero_name": "塔里克",
+              "pred_hero_id": "2505",
+              "pred_hero_name": "约里克",
+              "score": 0.8881,
+              "margin": 0.3203,
+              "support": 0.8704
+            }
+          ]
+        },
+        "combined_total": 360,
+        "combined_correct": 201,
+        "combined_errors": 1
+      },
+      {
+        "row": "2_after_38cls_cosine_1nn",
+        "label": "扩库后 · 余弦 1-NN（38类）",
+        "threshold": {
+          "score": 0.85,
+          "margin": 0.1,
+          "support": 0.85
+        },
+        "calibration": {
+          "total": 152,
+          "in_library": 99,
+          "named": 75,
+          "correct": 75,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.4934,
+          "output_rate": 0.4934,
+          "precision": 1.0,
+          "error_cases": []
+        },
+        "evaluation": {
+          "total": 208,
+          "in_library": 129,
+          "named": 123,
+          "correct": 122,
+          "errors": 1,
+          "errors_in_lib": 1,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.5865,
+          "output_rate": 0.5913,
+          "precision": 0.9919,
+          "error_cases": [
+            {
+              "crop_id": "70991aa64a0bb07c2563_001",
+              "true_hero_id": "5451",
+              "true_hero_name": "塔里克",
+              "pred_hero_id": "2505",
+              "pred_hero_name": "约里克",
+              "score": 0.8881,
+              "margin": 0.2909,
+              "support": 0.8704
+            }
+          ]
+        },
+        "combined_total": 360,
+        "combined_correct": 197,
+        "combined_errors": 1
+      },
+      {
+        "row": "3_before_28cls_hybrid_linear",
+        "label": "扩库前 · 融合线性分类器（28类）",
+        "threshold": {
+          "softmax_prob": 0.65,
+          "cosine_sim": 0.9
+        },
+        "calibration": {
+          "total": 152,
+          "in_library": 92,
+          "named": 90,
+          "correct": 90,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.5921,
+          "output_rate": 0.5921,
+          "precision": 1.0
+        },
+        "evaluation": {
+          "total": 208,
+          "in_library": 116,
+          "named": 111,
+          "correct": 111,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.5337,
+          "output_rate": 0.5337,
+          "precision": 1.0
+        },
+        "combined_total": 360,
+        "combined_correct": 201,
+        "combined_errors": 0
+      },
+      {
+        "row": "4_after_38cls_hybrid_linear",
+        "label": "扩库后 · 融合线性分类器（38类）",
+        "threshold": {
+          "softmax_prob": 0.51,
+          "cosine_sim": 0.88
+        },
+        "calibration": {
+          "total": 152,
+          "in_library": 99,
+          "named": 97,
+          "correct": 97,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.6382,
+          "output_rate": 0.6382,
+          "precision": 1.0
+        },
+        "evaluation": {
+          "total": 208,
+          "in_library": 129,
+          "named": 114,
+          "correct": 114,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.5481,
+          "output_rate": 0.5481,
+          "precision": 1.0
+        },
+        "combined_total": 360,
+        "combined_correct": 211,
+        "combined_errors": 0
+      }
+    ],
+    "same_list_deltas": {
+      "after_38cls_hybrid_vs_after_38cls_1nn": {
+        "calibration_correct_diff": 22,
+        "evaluation_correct_diff": -8,
+        "combined_correct_diff": 14,
+        "combined_errors_diff": -1
+      },
+      "after_38cls_hybrid_vs_before_28cls_hybrid": {
+        "calibration_correct_diff": 7,
+        "evaluation_correct_diff": 3,
+        "combined_correct_diff": 10
+      },
+      "after_38cls_hybrid_vs_before_28cls_1nn": {
+        "calibration_correct_diff": 7,
+        "evaluation_correct_diff": 3,
+        "combined_correct_diff": 10,
+        "combined_errors_diff": -1
+      }
+    }
+  },
+  "same_list_151_203_no_g0061": {
+    "manifest_tag": "fixed_151_203_excluding_g0061",
+    "calibration_size": 151,
+    "evaluation_size": 203,
+    "rows": [
+      {
+        "row": "1_before_28cls_cosine_1nn",
+        "label": "扩库前 · 余弦 1-NN（28类）",
+        "threshold": {
+          "score": 0.85,
+          "margin": 0.1,
+          "support": 0.85
+        },
+        "calibration": {
+          "total": 151,
+          "in_library": 91,
+          "named": 90,
+          "correct": 90,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.596,
+          "output_rate": 0.596,
+          "precision": 1.0,
+          "error_cases": []
+        },
+        "evaluation": {
+          "total": 203,
+          "in_library": 111,
+          "named": 111,
+          "correct": 111,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.5468,
+          "output_rate": 0.5468,
+          "precision": 1.0,
+          "error_cases": []
+        },
+        "combined_total": 354,
+        "combined_correct": 201,
+        "combined_errors": 0
+      },
+      {
+        "row": "2_after_38cls_cosine_1nn",
+        "label": "扩库后 · 余弦 1-NN（38类）",
+        "threshold": {
+          "score": 0.85,
+          "margin": 0.1,
+          "support": 0.85
+        },
+        "calibration": {
+          "total": 151,
+          "in_library": 98,
+          "named": 75,
+          "correct": 75,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.4967,
+          "output_rate": 0.4967,
+          "precision": 1.0,
+          "error_cases": []
+        },
+        "evaluation": {
+          "total": 203,
+          "in_library": 124,
+          "named": 122,
+          "correct": 122,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.601,
+          "output_rate": 0.601,
+          "precision": 1.0,
+          "error_cases": []
+        },
+        "combined_total": 354,
+        "combined_correct": 197,
+        "combined_errors": 0
+      },
+      {
+        "row": "3_before_28cls_hybrid_linear",
+        "label": "扩库前 · 融合线性分类器（28类）",
+        "threshold": {
+          "softmax_prob": 0.65,
+          "cosine_sim": 0.9
+        },
+        "calibration": {
+          "total": 151,
+          "in_library": 91,
+          "named": 90,
+          "correct": 90,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.596,
+          "output_rate": 0.596,
+          "precision": 1.0
+        },
+        "evaluation": {
+          "total": 203,
+          "in_library": 111,
+          "named": 111,
+          "correct": 111,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.5468,
+          "output_rate": 0.5468,
+          "precision": 1.0
+        },
+        "combined_total": 354,
+        "combined_correct": 201,
+        "combined_errors": 0
+      },
+      {
+        "row": "4_after_38cls_hybrid_linear",
+        "label": "扩库后 · 融合线性分类器（38类）",
+        "threshold": {
+          "softmax_prob": 0.51,
+          "cosine_sim": 0.88
+        },
+        "calibration": {
+          "total": 151,
+          "in_library": 98,
+          "named": 97,
+          "correct": 97,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.6424,
+          "output_rate": 0.6424,
+          "precision": 1.0
+        },
+        "evaluation": {
+          "total": 203,
+          "in_library": 124,
+          "named": 114,
+          "correct": 114,
+          "errors": 0,
+          "errors_in_lib": 0,
+          "errors_out_of_lib": 0,
+          "correct_over_total": 0.5616,
+          "output_rate": 0.5616,
+          "precision": 1.0
+        },
+        "combined_total": 354,
+        "combined_correct": 211,
+        "combined_errors": 0
+      }
+    ],
+    "same_list_deltas": {
+      "after_38cls_hybrid_vs_after_38cls_1nn": {
+        "calibration_correct_diff": 22,
+        "evaluation_correct_diff": -8,
+        "combined_correct_diff": 14,
+        "combined_errors_diff": 0
+      },
+      "after_38cls_hybrid_vs_before_28cls_hybrid": {
+        "calibration_correct_diff": 7,
+        "evaluation_correct_diff": 3,
+        "combined_correct_diff": 10
+      },
+      "after_38cls_hybrid_vs_before_28cls_1nn": {
+        "calibration_correct_diff": 7,
+        "evaluation_correct_diff": 3,
+        "combined_correct_diff": 10,
+        "combined_errors_diff": 0
+      }
+    }
+  }
+}
