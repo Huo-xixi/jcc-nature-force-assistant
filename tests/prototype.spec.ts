@@ -33,15 +33,22 @@ test('截图识别、人工修正和推荐在一个页面完成', async ({ page 
 });
 
 test('真实图片上传后可预览并进入人工确认', async ({ page }) => {
-  await page.route('http://127.0.0.1:8000/api/v1/vision/recognize-one-cost', async (route) => {
+  await page.route('http://127.0.0.1:8000/api/v1/vision/recognize-shop', async (route) => {
     await route.fulfill({
       status: 200,
       contentType: 'application/json',
       headers: { 'Access-Control-Allow-Origin': '*' },
       body: JSON.stringify({
+        schema_version: 2,
+        mode: 'shop_template_match',
+        catalog: [
+          { id: '1507', name: '韦鲁斯', cost: 1 },
+          { id: '1502', name: '蕾欧娜', cost: 1 },
+          { id: '4501', name: '莫甘娜', cost: 4 },
+        ],
         results: [
-          { id: '1507', name: '韦鲁斯', confidence: 0.81, accepted: true },
-          { id: '1502', name: '蕾欧娜', confidence: 0.78, accepted: true },
+          { id: '1507', name: '韦鲁斯', cost: 1, confidence: 0.81, accepted: true },
+          { id: '4501', name: '莫甘娜', cost: 4, confidence: 0.78, accepted: true },
           { id: null, name: '未知', confidence: 0.52, accepted: false },
           { id: null, name: '未知', confidence: 0.49, accepted: false },
           { id: null, name: '未知', confidence: 0.44, accepted: false },
@@ -60,6 +67,7 @@ test('真实图片上传后可预览并进入人工确认', async ({ page }) => 
   await expect(page.locator('.file-meta')).toContainText('mumu-test.png');
   await expect(page.locator('.file-meta')).toContainText('真实识别完成');
   await expect(page.locator('[data-candidate="0"]')).toHaveValue('1507');
+  await expect(page.locator('[data-candidate="1"]')).toHaveValue('4501');
   await expect(page.locator('[data-candidate="2"]')).toHaveValue('');
 });
 

@@ -143,7 +143,7 @@
     "id":"dataj_115_akali_camille","name":"卡丽蜜儿","season":"S18","version":"18.4","tier":"A",
     "traits":["inferno","eclipse_knight","guardian","berserker","quickstriker","dominator"],
     "champions":[
-      {"champion_id":"1513","position":"middle","is_core":true,"target_star":3,"recommended_item_ids":["edge_of_night","jeweled_gauntlet","hand_of_justice"]},
+      {"champion_id":"1506","position":"middle","is_core":true,"target_star":3,"recommended_item_ids":["edge_of_night","jeweled_gauntlet","hand_of_justice"]},
       {"champion_id":"1505","position":"middle","is_core":true,"target_star":3,"recommended_item_ids":["infinityedge","steraksgage","quicksilver"]},
       {"champion_id":"1500","position":"front","is_core":true,"target_star":3,"recommended_item_ids":["redemption","ironwill","warmogsarmor"]},
       {"champion_id":"1507","position":"back","is_core":true,"target_star":3,"recommended_item_ids":["infinityedge","spear_of_shojin","lastwhisper"]},

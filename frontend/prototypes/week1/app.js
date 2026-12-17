@@ -1,11 +1,21 @@
 /* Single-screen course demo: image input, human correction, recommendation. */
 (() => {
   const data = globalThis.Week1Fixtures;
-  const VISION_API = 'http://127.0.0.1:8000/api/v1/vision/recognize-one-cost';
+  const VISION_API = 'http://127.0.0.1:8000/api/v1/vision/recognize-shop';
+  let championCatalog = [...data.champions];
   const state = { imageUrl: '', fileName: '', status: '等待上传', candidates: [], recommendations: [] };
   const workspace = document.querySelector('#workspace');
   const escape = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
-  const championName = (id) => data.champions.find((row) => row.id === id)?.name ?? data.names[id] ?? id;
+  const championName = (id) => championCatalog.find((row) => row.id === id)?.name ?? data.names[id] ?? id;
+  const mergeCatalog = (rows = []) => {
+    if (rows.length >= 70) {
+      championCatalog = [...rows].sort((a, b) => a.cost - b.cost || a.name.localeCompare(b.name, 'zh-CN'));
+      return;
+    }
+    const byId = new Map(championCatalog.map((row) => [row.id, row]));
+    rows.forEach((row) => byId.set(row.id, { ...byId.get(row.id), ...row }));
+    championCatalog = [...byId.values()].sort((a, b) => a.cost - b.cost || a.name.localeCompare(b.name, 'zh-CN'));
+  };
   let feedbackTimer;
 
   function notice(text) {
@@ -37,16 +47,19 @@
       });
       const payload = await response.json();
       if (!response.ok) throw new Error(payload.detail || `识别接口返回 ${response.status}`);
+      mergeCatalog(payload.catalog);
       state.candidates = payload.results.map((row) => ({
         id: row.id || '',
+        name: row.name,
+        cost: row.cost,
         confidence: row.confidence,
         included: row.accepted,
-        source: row.accepted ? '一费卡识别' : '待人工修正',
+        source: row.accepted ? '商店识别' : '待人工修正',
       }));
       const accepted = state.candidates.filter((row) => row.included).length;
-      state.status = `真实识别完成 · ${accepted}/5 个一费卡位`;
+      state.status = `真实识别完成 · ${accepted}/5 个商店卡位`;
       render();
-      notice(`识别到 ${accepted} 个一费英雄，其余卡位请人工修正。`);
+      notice(`识别到 ${accepted} 个英雄，其余卡位请人工修正。`);
     } catch (error) {
       state.status = '识别服务未启动';
       state.candidates = [];
@@ -76,7 +89,7 @@
     return `<article class="candidate ${row.included ? '' : 'excluded'}">
       <label class="include"><input type="checkbox" data-include="${index}" ${row.included ? 'checked' : ''} /><span>纳入推荐</span></label>
       <div class="portrait" aria-hidden="true">${row.id ? escape(championName(row.id).slice(0, 1)) : '?'}</div>
-      <label class="hero-select"><span>英雄 ${String(index + 1).padStart(2, '0')}</span><select data-candidate="${index}" aria-label="修正第 ${index + 1} 个英雄"><option value="" ${row.id ? '' : 'selected'}>未识别，请选择</option>${data.champions.map((champion) => `<option value="${champion.id}" ${champion.id === row.id ? 'selected' : ''}>${escape(champion.name)}</option>`).join('')}</select></label>
+      <label class="hero-select"><span>英雄 ${String(index + 1).padStart(2, '0')}</span><select data-candidate="${index}" aria-label="修正第 ${index + 1} 个英雄"><option value="" ${row.id ? '' : 'selected'}>未识别，请选择</option>${championCatalog.map((champion) => `<option value="${champion.id}" ${champion.id === row.id ? 'selected' : ''}>${champion.cost}费 · ${escape(champion.name)}</option>`).join('')}</select></label>
       <span class="${confidenceClass}">${confidence}</span>
       <button type="button" class="icon-button" data-action="delete" data-index="${index}" aria-label="删除${escape(championName(row.id))}">×</button>
     </article>`;
@@ -135,6 +148,9 @@
     if (target.dataset.candidate !== undefined) {
       const row = state.candidates[Number(target.dataset.candidate)];
       row.id = target.value;
+      const champion = championCatalog.find((item) => item.id === row.id);
+      row.name = champion?.name || '未知';
+      row.cost = champion?.cost ?? null;
       row.source = '人工修正';
       row.confidence = null;
       row.included = true;
@@ -162,7 +178,8 @@
       notice('已载入模拟候选，请人工核对后再生成推荐。');
     }
     if (action === 'add') {
-      state.candidates.push({ id: data.champions.find((row) => row.cost === 1)?.id || '', confidence: null, included: true, source: '人工补录' });
+      const first = championCatalog[0];
+      state.candidates.push({ id: first?.id || '', name: first?.name || '未知', cost: first?.cost ?? null, confidence: null, included: true, source: '人工补录' });
       state.recommendations = [];
       render();
     }

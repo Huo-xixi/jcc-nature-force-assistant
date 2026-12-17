@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>金铲铲 S18 离线全链路识别与阵容推荐</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #fafafa;
+    --border: #d5d5d5;
+    --border-soft: #e6e6e6;
+    --ink: #111111;
+    --muted: #666666;
+    --accent: #1d4ed8;
+    --accent-soft: #eff6ff;
+    --accent-border: #bfdbfe;
+    --ok: #15803d;
+    --ok-soft: #f0fdf4;
+    --warn: #b45309;
+    --danger: #b91c1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 14px/1.65 Arial, "Microsoft YaHei", sans-serif;
+  }
+  main {
+    max-width: 1480px;
+    margin: 0 auto;
+    padding: 24px 28px 40px;
+  }
+
+  /* Header */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 18px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+  }
+  .sub {
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .mode-group {
+    display: inline-flex;
+    border: 1px solid var(--ink);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .mode-group button {
+    border: 0;
+    border-radius: 0;
+    padding: 7px 14px;
+    background: #fff;
+    color: var(--ink);
+  }
+  .mode-group button + button {
+    border-left: 1px solid var(--ink);
+  }
+  .mode-group button.active {
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  .status-pill {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .status-pill.prep {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .status-pill.skip {
+    background: #f5f5f5;
+    border-color: var(--border);
+    color: var(--muted);
+  }
+
+  /* KPI Strip */
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .kpi {
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    background: #fff;
+    padding: 12px 14px;
+  }
+  .kpi .k { font-size: 12px; color: var(--muted); }
+  .kpi .v { font-size: 20px; font-weight: 700; color: var(--ink); margin: 2px 0; }
+  .kpi .d { font-size: 12px; color: var(--muted); }
+
+  /* Panels & Controls */
+  .panel {
+    background: #fff;
+    border: 1px solid var(--border);
+    padding: 16px 18px;
+    margin: 0 0 18px;
+  }
+  h2 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .muted { color: var(--muted); }
+  .small { font-size: 12.5px; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(300px, 1.05fr);
+    gap: 18px;
+    align-items: start;
+  }
+
+  button, select {
+    font: inherit;
+    font-size: 13px;
+    border: 1px solid var(--ink);
+    background: #fff;
+    color: var(--ink);
+    padding: 6px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+  select {
+    border-color: #999;
+    padding: 6px 8px;
+  }
+  button:hover { background: #f3f4f6; }
+  button.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  button.primary:hover { background: #1e40af; }
+  button:focus-visible, select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .controls label {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-left: 4px;
+  }
+
+  /* Video Stage */
+  .stage {
+    position: relative;
+    background: #111;
+    border: 1px solid var(--border);
+    line-height: 0;
+  }
+  .stage video {
+    display: block;
+    width: 100%;
+  }
+  .stage canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  /* Filmstrip */
+  .filmstrip {
+    display: flex;
+    gap: 2px;
+    margin-top: 10px;
+    padding: 5px 6px;
+    background: var(--surface);
+    border: 1px solid var(--border-soft);
+  }
+  .dot {
+    flex: 1;
+    height: 10px;
+    background: #d4d4d8;
+    cursor: pointer;
+  }
+  .dot.prep { background: var(--accent); }
+  .dot.current {
+    background: var(--ink);
+    outline: 2px solid var(--ink);
+    z-index: 2;
+  }
+  .dot:hover { opacity: 0.75; }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .legend i {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-right: 5px;
+    vertical-align: -1px;
+  }
+
+  /* Sidebar tags & shop */
+  .tag {
+    display: inline-block;
+    background: #f5f5f5;
+    border: 1px solid #d4d4d4;
+    padding: 3px 9px;
+    margin: 3px 5px 3px 0;
+    border-radius: 2px;
+    font-size: 13px;
+    color: var(--ink);
+  }
+  .tag.accent {
+    background: var(--accent-soft);
+    border-color: var(--accent-border);
+    color: var(--accent);
+  }
+  .tag.warn {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: var(--danger);
+  }
+  .kv-line {
+    border-left: 2px solid var(--border);
+    padding-left: 10px;
+    margin-top: 6px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .kv-line b { color: var(--ink); }
+
+  .shop-list {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .shop-slot {
+    border: 1px solid var(--border);
+    padding: 7px 4px;
+    text-align: center;
+    background: #fff;
+  }
+  .shop-slot.ok {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .shop-slot.skip {
+    border-style: dashed;
+    background: var(--surface);
+    color: var(--muted);
+  }
+  .shop-slot b {
+    display: block;
+    font-size: 13px;
+    color: var(--ink);
+  }
+  .shop-slot.skip b { color: var(--muted); font-weight: 400; }
+  .shop-slot small {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  /* Lineups */
+  .buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .lineup-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 12px;
+  }
+  .lineup-card {
+    border: 1px solid var(--border);
+    background: #fff;
+    padding: 14px 16px;
+  }
+  .lineup-card h3 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .score-text {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+  .member {
+    display: inline-block;
+    border: 1px dashed #bdbdbd;
+    padding: 2px 7px;
+    margin: 2px 4px 2px 0;
+    font-size: 12.5px;
+    color: var(--ink);
+  }
+  .member.owned {
+    background: var(--ink);
+    color: #fff;
+    border: 1px solid var(--ink);
+  }
+  .lineup-card p {
+    margin: 7px 0 0;
+    font-size: 12.5px;
+    color: #333;
+  }
+  .extra-chip {
+    border: 1px solid var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 2px 8px;
+    font-size: 12.5px;
+  }
+
+  @media (max-width: 1080px) {
+    .layout { grid-template-columns: 1fr; }
+    .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .lineup-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    main { padding: 14px; }
+    .kpi-row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>金铲铲 S18 离线全链路识别与阵容推荐</h1>
+      <div class="sub">独立录屏 <code>金铲铲之战(16).mp4</code>（3-3～5-2，113 帧）· 准备阶段自动门控 + 棋子/商店/装备识别 + 38 套阵容推荐（候选输出率 ≠ 准确率）</div>
+    </div>
+    <div class="header-right">
+      <div class="mode-group" role="group" aria-label="算法版本切换">
+        <button id="btnV3" class="active" onclick="setMode('v3')">v3 优化版（门控 + 过滤 + 共识）</button>
+        <button id="btnV2" onclick="setMode('v2')">v2 冻结基线（无门控）</button>
+      </div>
+      <span id="gatePill" class="status-pill">加载中…</span>
+    </div>
+  </header>
+
+  <section class="kpi-row" id="kpiRow"></section>
+
+  <div class="layout">
+    <div>
+      <section class="panel">
+        <div class="controls">
+          <button class="primary" onclick="stepPrep(-1)">上一准备帧</button>
+          <button class="primary" onclick="stepPrep(1)">下一准备帧</button>
+          <button onclick="stepFrame(-1)">上一帧</button>
+          <button onclick="stepFrame(1)">下一帧</button>
+          <select id="speed" aria-label="播放倍速" onchange="video.playbackRate=Number(this.value)">
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1×</option>
+            <option value="2">2×</option>
+            <option value="4">4×</option>
+          </select>
+          <label><input type="checkbox" id="showBoxes" checked> 棋子框</label>
+          <label><input type="checkbox" id="showFiltered" checked> v3 拦截/拒识框</label>
+          <label><input type="checkbox" id="showShopEq" checked> 商店与装备框</label>
+          <span class="muted small" id="frameInfo" style="margin-left:auto"></span>
+        </div>
+
+        <div class="stage">
+          <video id="video" src="/video" poster="/frames/00000000.jpg" controls preload="metadata"></video>
+          <canvas id="overlay"></canvas>
+        </div>
+
+        <div class="filmstrip" id="filmstrip" title="蓝色为准备阶段触发帧，浅灰为非准备跳过帧，点击直达"></div>
+        <div class="legend">
+          <span><i style="background:#16a34a"></i>有效棋子输出</span>
+          <span><i style="background:#2563eb"></i>别名修正 / 共识救回与纠错</span>
+          <span><i style="background:#d97706"></i>低分差 / OOV 拒识 (unknown)</span>
+          <span><i style="background:#dc2626"></i>v3 拦截的非棋子/重复误检</span>
+          <span><i style="background:#111111"></i>商店五槽位 / 左侧装备</span>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>
+          <span>阵容推荐（<span id="recoModeLabel">v3 优化版</span>）</span>
+          <span class="muted small" id="recoSourceNote"></span>
+        </h2>
+        <div class="muted small" style="margin-bottom:10px">S18 · 18.4 阵容库（38 套），匹配分表示当前棋子与装备的适配程度，不是胜率。</div>
+        <div class="buttons">
+          <select id="addChamp" aria-label="选择补充棋子"></select>
+          <button onclick="addExtra('champion')">添加棋子</button>
+          <select id="addItem" aria-label="选择补充装备"></select>
+          <button onclick="addExtra('item')">添加装备</button>
+          <button onclick="clearExtras()">清空补充</button>
+        </div>
+        <div id="extrasHost" class="buttons" style="margin-top:8px"></div>
+        <div class="lineup-grid" id="lineupGrid"></div>
+        <div class="muted small" id="lineupFootnote" style="margin-top:10px"></div>
+      </section>
+    </div>
+
+    <aside>
+      <section class="panel">
+        <h2><span>准备阶段门控</span><span class="muted small" id="gateMs"></span></h2>
+        <div id="gateDetail" class="small muted">等待数据…</div>
+      </section>
+
+      <section class="panel">
+        <h2><span>己方棋子</span><span class="muted small" id="pieceCount"></span></h2>
+        <div id="pieceTags"></div>
+        <div id="diffSummary" class="kv-line"></div>
+      </section>
+
+      <section class="panel">
+        <h2><span>商店五槽位</span><span class="muted small" id="shopMeta"></span></h2>
+        <div class="shop-list" id="shopGrid"></div>
+      </section>
+
+      <section class="panel">
+        <h2><span>左侧装备</span><span class="muted small" id="eqMeta"></span></h2>
+        <div id="eqTags"></div>
+        <div class="muted small" style="margin-top:8px">仅统计左侧可见装备槽；消耗品与已穿戴装备不计入阵容装备评分。</div>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<script>
+const video = document.getElementById('video');
+const canvas = document.getElementById('overlay');
+const ctx = canvas.getContext('2d');
+
+let bundle = null;
+let mode = 'v3';
+let currentIdx = -1;
+let extraChampions = [];
+let extraItems = [];
+let manualReco = null;
+
+function setMode(m) {
+  mode = m;
+  document.getElementById('btnV3').classList.toggle('active', m === 'v3');
+  document.getElementById('btnV2').classList.toggle('active', m === 'v2');
+  manualReco = null;
+  if (currentIdx >= 0) {
+    renderPanels(currentIdx);
+    drawOverlay(currentIdx, true);
+    if (extraChampions.length || extraItems.length) recalcManualReco();
+  }
+}
+
+function indexAt(t) {
+  if (!bundle) return 0;
+  let lo = 0, hi = bundle.frames.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1;
+    if (bundle.frames[mid].time <= t + 0.05) lo = mid + 1;
+    else hi = mid;
+  }
+  return Math.max(0, lo - 1);
+}
+
+function jumpTo(idx) {
+  if (!bundle) return;
+  idx = Math.max(0, Math.min(bundle.frames.length - 1, idx));
+  video.pause();
+  video.currentTime = bundle.frames[idx].time;
+  currentIdx = idx;
+  manualReco = null;
+  renderPanels(idx);
+  drawOverlay(idx, true);
+  if (extraChampions.length || extraItems.length) recalcManualReco();
+}
+
+function stepFrame(delta) { jumpTo((currentIdx < 0 ? 0 : currentIdx) + delta); }
+
+function stepPrep(delta) {
+  if (!bundle) return;
+  let i = (currentIdx < 0 ? 0 : currentIdx) + delta;
+  while (i >= 0 && i < bundle.frames.length) {
+    if (bundle.frames[i].phase_gate.is_preparation) { jumpTo(i); return; }
+    i += delta;
+  }
+}
+
+function drawBox(b, label, color, dashed = false) {
+  const [x1, y1, x2, y2] = b;
+  ctx.save();
+  if (dashed) ctx.setLineDash([10, 6]);
+  ctx.strokeStyle = '#000';
+  ctx.lineWidth = dashed ? 5 : 6;
+  ctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
+  ctx.strokeStyle = color;
+  ctx.lineWidth = dashed ? 2.5 : 3;
+  ctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
+  ctx.setLineDash([]);
+  if (label) {
+    ctx.font = 'bold 20px Arial, "Microsoft YaHei", sans-serif';
+    const tw = ctx.measureText(label).width + 14;
+    const ly = Math.max(0, y1 - 28);
+    ctx.fillStyle = 'rgba(17,17,17,0.9)';
+    ctx.fillRect(x1, ly, tw, 28);
+    ctx.fillStyle = color === '#111111' ? '#ffffff' : color;
+    ctx.fillText(label, x1 + 7, ly + 21);
+  }
+  ctx.restore();
+}
+
+function drawOverlay(idx, forceShow = false) {
+  if (!bundle) return;
+  const fr = bundle.frames[idx];
+  canvas.width = bundle.source.width;
+  canvas.height = bundle.source.height;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const nearSample = forceShow || video.paused || Math.abs(video.currentTime - fr.time) <= 4.0;
+  if (!nearSample) return;
+
+  const st = fr[mode];
+  const showBoxes = document.getElementById('showBoxes').checked;
+  const showFiltered = document.getElementById('showFiltered').checked;
+  const showShopEq = document.getElementById('showShopEq').checked;
+
+  if (showBoxes) {
+    if (mode === 'v3') {
+      if (st.triggered) {
+        for (const r of st.records) {
+          if (r.accepted) {
+            const isUp = (r.v3_tag === 'alias_fixed' || r.v3_tag === 'temporal_rescued' || r.v3_tag === 'temporal_corrected');
+            const color = isUp ? '#60a5fa' : '#4ade80';
+            const suffix = r.v3_tag === 'alias_fixed' ? ' [改别名]' : (r.v3_tag === 'temporal_rescued' ? ' [共识救回]' : (r.v3_tag === 'temporal_corrected' ? ' [共识纠错]' : ''));
+            drawBox(r.xyxy, r.name + suffix, color, false);
+          } else if (showFiltered) {
+            const lbl = r.v3_tag === 'rejected_oov_margin' ? `拒识 (${r.orig_v2_name})` : 'unknown';
+            drawBox(r.xyxy, lbl, '#fbbf24', true);
+          }
+        }
+        if (showFiltered) {
+          for (const f of st.filtered_out) {
+            drawBox(f.xyxy, `拦截误检 (${f.orig_v2_name})`, '#f87171', true);
+          }
+        }
+      }
+    } else {
+      for (const r of st.records) {
+        drawBox(r.xyxy, r.name, r.accepted ? '#4ade80' : '#fbbf24', !r.accepted);
+      }
+    }
+  }
+
+  if (showShopEq) {
+    const shop = st.shop;
+    if (shop && shop.results && (mode === 'v2' || st.triggered)) {
+      for (const s of shop.results) {
+        if (s.accepted) drawBox(s.xyxy, `商店 ${s.slot_index + 1} · ${s.hero_name}`, '#ffffff', false);
+        else if (s.filtered_out && showFiltered) drawBox(s.xyxy, '空槽跳过', '#a1a1aa', true);
+      }
+    }
+    if (st.equipment && (mode === 'v2' || st.triggered)) {
+      for (const e of st.equipment) {
+        if (e.accepted) drawBox(e.xyxy, e.name, '#ffffff', false);
+      }
+    }
+  }
+}
+
+function renderKPIs() {
+  const s = bundle.summary;
+  const sc = s.shop_comparison;
+  const host = document.getElementById('kpiRow');
+  const cards = [
+    ['准备阶段自动门控', `${s.phase_gate_triggered} / ${s.samples} 帧触发`, `跳过 ${(s.phase_gate_skip_ratio * 100).toFixed(1)}% 非准备帧 · ${s.phase_gate_avg_ms} ms/帧`],
+    ['第 16 段准备阶段命中率 (v2 → v3)', '68.83% → 81.57%', '零调参消融 +12.74 pp · 非棋子误检 −74.4%'],
+    ['商店前置空槽/门控过滤', `省时 ${(sc.v3_gated_prefiltered_shop.time_saved_ratio * 100).toFixed(1)}%`, `跳过 ${sc.v3_gated_prefiltered_shop.slots_skipped}/${sc.v2_raw_shop.slots_evaluated} 槽位 · 准备帧保留 ${(sc.v3_gated_prefiltered_shop.prep_retention_vs_raw * 100).toFixed(0)}%`],
+    ['S18 离线阵容库联动', `${s.lineup_count} 套阵容实时评分`, '零模拟器依赖 · 支持手动补棋子/装备重算'],
+  ];
+  host.innerHTML = cards.map(([k, v, d]) => `<div class="kpi"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`).join('');
+}
+
+function renderPanels(idx) {
+  const fr = bundle.frames[idx];
+  const g = fr.phase_gate;
+  const st = fr[mode];
+
+  document.querySelectorAll('#filmstrip .dot').forEach((d, i) => d.classList.toggle('current', i === idx));
+  document.getElementById('frameInfo').textContent = `采样帧 #${fr.sample_frame} / ${bundle.frames.length} · ${fr.time.toFixed(1)} s`;
+
+  const pill = document.getElementById('gatePill');
+  if (g.is_preparation) {
+    pill.className = 'status-pill prep';
+    pill.textContent = '准备阶段 · 自动触发识别';
+  } else {
+    pill.className = 'status-pill skip';
+    pill.textContent = `非准备阶段 (${g.predicted_state}) · 自动跳过`;
+  }
+
+  document.getElementById('gateMs').textContent = `${g.elapsed_ms} ms`;
+  document.getElementById('gateDetail').innerHTML = `
+    状态：<b>${g.is_preparation ? '准备阶段（触发全链路）' : '非准备阶段（拦截待机）'}</b><br>
+    依据：<code>${g.reason}</code><br>
+    信号：头盔水印 NCC <b>${g.signals.helmet_ncc}</b> · 上半区边密度 <b>${g.signals.uc_edges}</b> · 亮度 <b>${g.signals.board_v}</b>
+  `;
+
+  // Pieces
+  const champs = st.champions || {};
+  const entries = Object.entries(champs).sort((a, b) => b[1] - a[1]);
+  const totalNamed = entries.reduce((acc, x) => acc + x[1], 0);
+  document.getElementById('pieceCount').textContent = (mode === 'v3' && !st.triggered && st.retained_from_sample_frame)
+    ? `沿用 #${st.retained_from_sample_frame} 帧（${totalNamed} 个）`
+    : `共 ${totalNamed} 个`;
+
+  const pt = document.getElementById('pieceTags');
+  pt.replaceChildren();
+  if (!entries.length) {
+    pt.innerHTML = '<span class="muted small">暂无识别到的棋子</span>';
+  } else {
+    for (const [nm, cnt] of entries) {
+      const span = document.createElement('span');
+      span.className = 'tag';
+      span.textContent = `${nm} × ${cnt}`;
+      pt.append(span);
+    }
+  }
+
+  const diffEl = document.getElementById('diffSummary');
+  if (mode === 'v3' && st.triggered) {
+    const fOut = st.filtered_out.length;
+    const rejOov = st.records.filter(r => r.v3_tag === 'rejected_oov_margin').length;
+    const aliasFix = st.records.filter(r => r.v3_tag === 'alias_fixed').length;
+    const rescued = st.records.filter(r => r.v3_tag === 'temporal_rescued').length;
+    const corrected = st.records.filter(r => r.v3_tag === 'temporal_corrected').length;
+    diffEl.innerHTML = `本帧 v3 改动：拦截误检 <b>${fOut}</b> · 低分差/OOV 拒识 <b>${rejOov}</b> · 改别名 <b>${aliasFix}</b> · 共识救回/纠错 <b>${rescued + corrected}</b>`;
+  } else if (mode === 'v3' && !st.triggered) {
+    diffEl.textContent = st.retained_from_sample_frame
+      ? `战斗/转场期间自动跳过检测，保留第 #${st.retained_from_sample_frame} 帧准备阶段结果，避免敌方棋子干扰。`
+      : '等待进入首个准备阶段触发。';
+  } else {
+    diffEl.textContent = `v2 冻结基线：对当前帧无门控全量运行（检测框 ${st.records.length}，≥0.75 候选 ${totalNamed}）。`;
+  }
+
+  // Shop
+  const shop = st.shop || { results: [] };
+  const accShop = (shop.results || []).filter(r => r.accepted).length;
+  const skipShop = (shop.results || []).filter(r => r.filtered_out).length;
+  document.getElementById('shopMeta').textContent = (mode === 'v3' && !st.triggered)
+    ? `沿用 #${st.retained_from_sample_frame || '-'} 帧`
+    : `匹配 ${accShop}/5 · 跳过 ${skipShop} · ${shop.elapsed_ms || 0} ms`;
+  const sg = document.getElementById('shopGrid');
+  sg.replaceChildren();
+  for (let s = 0; s < 5; s++) {
+    const r = (shop.results || []).find(x => x.slot_index === s);
+    const box = document.createElement('div');
+    box.className = 'shop-slot' + (r && r.accepted ? ' ok' : (r && r.filtered_out ? ' skip' : ''));
+    box.innerHTML = r
+      ? `<b>${r.accepted ? r.hero_name : (r.filtered_out ? (r.filter_reason === 'empty_slot' ? '空槽' : '跳过') : '未知')}</b><small>${s + 1}号 · ${r.inliers}点</small>`
+      : `<b>—</b><small>${s + 1}号</small>`;
+    sg.append(box);
+  }
+
+  // Equipment
+  const eqItems = Object.entries(st.items || {});
+  document.getElementById('eqMeta').textContent = `${eqItems.reduce((a, x) => a + x[1], 0)} 件`;
+  const eqHost = document.getElementById('eqTags');
+  eqHost.replaceChildren();
+  if (!eqItems.length) {
+    eqHost.innerHTML = '<span class="muted small">本帧未检测到左侧可用装备</span>';
+  } else {
+    for (const [nm, cnt] of eqItems) {
+      const span = document.createElement('span');
+      span.className = 'tag accent';
+      span.textContent = `${nm} × ${cnt}`;
+      eqHost.append(span);
+    }
+  }
+
+  // Lineups
+  document.getElementById('recoModeLabel').textContent = mode === 'v3' ? 'v3 优化版' : 'v2 冻结基线';
+  document.getElementById('recoSourceNote').textContent = (mode === 'v3' && !st.triggered && st.retained_from_sample_frame)
+    ? `非准备阶段沿用第 #${st.retained_from_sample_frame} 帧推荐`
+    : `同步第 #${fr.sample_frame} 帧`;
+  renderLineups(manualReco || st.recommendations);
+}
+
+function renderLineups(reco) {
+  const grid = document.getElementById('lineupGrid');
+  const foot = document.getElementById('lineupFootnote');
+  grid.replaceChildren();
+  if (!reco || reco.status !== 'ok' || !reco.results || !reco.results.length) {
+    grid.innerHTML = `<div class="muted small">${(reco && reco.reason) || '等待识别到己方棋子或手动补充后生成推荐。'}</div>`;
+    foot.textContent = '';
+    return;
+  }
+  for (const row of reco.results) {
+    const card = document.createElement('article');
+    card.className = 'lineup-card';
+    const membersHtml = row.members.map(m => `<span class="member${m.owned ? ' owned' : ''}">${m.name}${m.core ? ' ★' : ''}</span>`).join('');
+    const eqStr = (row.equipment || []).map(e => `${e.champion} → ${e.item}（${e.method}）`).join('；') || '暂未匹配到可用装备';
+    card.innerHTML = `
+      <h3><span>${row.name}</span><span class="score-text">${row.score} 分</span></h3>
+      <div>${membersHtml}</div>
+      <p>${row.reason}</p>
+      <p><b>缺少核心：</b>${(row.missing_core || []).join('、') || '已齐全'}</p>
+      <p><b>商店可补：</b>${(row.shop_targets || []).join('、') || '暂无'}</p>
+      <p><b>配装建议：</b>${eqStr}</p>
+    `;
+    grid.append(card);
+  }
+  foot.textContent = `★ 核心棋子；黑底为已拥有。本次推荐使用：${(reco.owned || []).join('、')}。${reco.score_note || ''}`;
+}
+
+function renderExtras() {
+  const host = document.getElementById('extrasHost');
+  host.replaceChildren();
+  for (const [arr, prefix] of [[extraChampions, '棋子 · '], [extraItems, '装备 · ']]) {
+    arr.forEach((x, idx) => {
+      const b = document.createElement('button');
+      b.className = 'extra-chip';
+      b.textContent = `${prefix}${x.name} ×`;
+      b.onclick = () => { arr.splice(idx, 1); renderExtras(); recalcManualReco(); };
+      host.append(b);
+    });
+  }
+}
+
+function addExtra(kind) {
+  const sel = document.getElementById(kind === 'champion' ? 'addChamp' : 'addItem');
+  const opt = sel.selectedOptions[0];
+  if (!opt) return;
+  const arr = kind === 'champion' ? extraChampions : extraItems;
+  if (kind === 'champion' && arr.some(x => x.id === opt.value)) return;
+  arr.push({ id: opt.value, name: opt.textContent });
+  renderExtras();
+  recalcManualReco();
+}
+
+function clearExtras() {
+  extraChampions = [];
+  extraItems = [];
+  manualReco = null;
+  renderExtras();
+  if (currentIdx >= 0) renderPanels(currentIdx);
+}
+
+async function recalcManualReco() {
+  if (!bundle || currentIdx < 0) return;
+  if (!extraChampions.length && !extraItems.length) {
+    manualReco = null;
+    renderPanels(currentIdx);
+    return;
+  }
+  const r = await fetch('/api/recommend', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      frame_idx: currentIdx,
+      mode,
+      champion_ids: extraChampions.map(x => x.id),
+      item_ids: extraItems.map(x => x.id),
+    }),
+  });
+  if (r.ok) {
+    manualReco = await r.json();
+    renderLineups(manualReco);
+  }
+}
+
+function paintLoop() {
+  requestAnimationFrame(paintLoop);
+  if (!bundle) return;
+  const idx = indexAt(video.currentTime);
+  drawOverlay(idx, false);
+  if (idx !== currentIdx) {
+    currentIdx = idx;
+    manualReco = null;
+    renderPanels(idx);
+    if (extraChampions.length || extraItems.length) recalcManualReco();
+  }
+}
+
+async function init() {
+  const [bRes, cRes] = await Promise.all([fetch('/api/bundle'), fetch('/api/catalog')]);
+  bundle = await bRes.json();
+  const cat = await cRes.json();
+
+  const chSel = document.getElementById('addChamp');
+  cat.champions.forEach(c => chSel.add(new Option(c.name, c.id)));
+  const itSel = document.getElementById('addItem');
+  cat.items.forEach(it => itSel.add(new Option(it.name, it.id)));
+
+  renderKPIs();
+  const fs = document.getElementById('filmstrip');
+  bundle.frames.forEach((f, idx) => {
+    const d = document.createElement('div');
+    d.className = 'dot' + (f.phase_gate.is_preparation ? ' prep' : '');
+    d.title = `#${f.sample_frame} (${f.time.toFixed(0)}s) · ${f.phase_gate.predicted_state}`;
+    d.onclick = () => jumpTo(idx);
+    fs.append(d);
+  });
+
+  currentIdx = 0;
+  renderPanels(0);
+  drawOverlay(0, true);
+  paintLoop();
+}
+
+['showBoxes', 'showFiltered', 'showShopEq'].forEach(id => {
+  document.getElementById(id).onchange = () => { if (currentIdx >= 0) drawOverlay(currentIdx, true); };
+});
+
+init();
+</script>
+</body>
+</html>

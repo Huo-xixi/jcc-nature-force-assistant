@@ -1,0 +1,4008 @@
+[
+  {
+    "id": "dataj_18_4_extra_100",
+    "name": "重装女警",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "2510",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "sharp_blade",
+          "runaanshurricane",
+          "guinsoosrageblade"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "4510",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "3500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "sunfire_cape",
+          "warmogsarmor"
+        ],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "2504",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,6"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,2"
+      },
+      {
+        "champion_id": "3508",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "1501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83720102",
+        "name": "重装战士"
+      },
+      {
+        "id": "83750102",
+        "name": "猎人"
+      },
+      {
+        "id": "83930101",
+        "name": "花仙子"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 4.01,
+      "pick_rate": 0.07,
+      "win_rate": 0.1093,
+      "top4_rate": 0.6015999999999999,
+      "sample_count": 1757
+    },
+    "source_url": "https://www.dataj.cc/comp/100",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/100?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "04156dfccf488335cfb808b26610ea9dedbd14d08521e86de6765ab4a0882245",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "薄暮法袍"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_101",
+    "name": "护卫蛇女",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3511",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "spear_of_shojin",
+          "morellonomicon"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "3515",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3502",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,6"
+      },
+      {
+        "champion_id": "4502",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,2"
+      },
+      {
+        "champion_id": "2503",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "1502",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "1500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,1"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83740103",
+        "name": "护卫"
+      },
+      {
+        "id": "85100101",
+        "name": "法师"
+      },
+      {
+        "id": "83730101",
+        "name": "绝命花妖"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 5.72,
+      "pick_rate": 0.01,
+      "win_rate": 0.0184,
+      "top4_rate": 0.2638,
+      "sample_count": 163
+    },
+    "source_url": "https://www.dataj.cc/comp/101",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/101?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "e624de1dd6c450acc506eabcc420c9711d1ad0188bb334022d60f3375e0205d8",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "虚空之杖"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_102",
+    "name": "黑豹轮",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4510",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "sharp_blade",
+          "spear_of_shojin",
+          "infinityedge"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "4507",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "jeweled_gauntlet",
+          "guinsoosrageblade"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4504",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "warmogsarmor",
+          "ironwill",
+          "ironwill"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "5451",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "3,3"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "3503",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "3,4"
+      },
+      {
+        "champion_id": "3512",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,4"
+      },
+      {
+        "champion_id": "1504",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,4"
+      },
+      {
+        "champion_id": "1508",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,3"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "84660101",
+        "name": "峡谷野怪"
+      },
+      {
+        "id": "85200101",
+        "name": "斗士"
+      },
+      {
+        "id": "84510101",
+        "name": "黑荆棘"
+      },
+      {
+        "id": "83750101",
+        "name": "猎人"
+      },
+      {
+        "id": "83700101",
+        "name": "魔战士"
+      },
+      {
+        "id": "84800101",
+        "name": "神谕"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      },
+      {
+        "id": "83720101",
+        "name": "重装战士"
+      },
+      {
+        "id": "83840101",
+        "name": "宝石骑士"
+      },
+      {
+        "id": "83980101",
+        "name": "帝王斑蝶"
+      },
+      {
+        "id": "83790101",
+        "name": "魔岩巨兽"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 5.15,
+      "pick_rate": 0.01,
+      "win_rate": 0.068,
+      "top4_rate": 0.3883,
+      "sample_count": 206
+    },
+    "source_url": "https://www.dataj.cc/comp/102",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/102?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "c7562f8a8623b6da8a86c96a95044134ea2a951714e3f7c10b61d2ca0b9bffb1",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "强袭者的链枷"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_103",
+    "name": "螳螂蛇女",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3511",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "morellonomicon",
+          "spear_of_shojin"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "3505",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "hand_of_justice",
+          "edge_of_night"
+        ],
+        "source_position": "4,6"
+      },
+      {
+        "champion_id": "3502",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "warmogsarmor",
+          "ironwill",
+          "redemption"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3515",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "4511",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "jeweled_gauntlet",
+          "nashors_tooth",
+          "spear_of_shojin"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4502",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,2"
+      },
+      {
+        "champion_id": "4513",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,4"
+      },
+      {
+        "champion_id": "2503",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,3"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83740102",
+        "name": "护卫"
+      },
+      {
+        "id": "85100102",
+        "name": "法师"
+      },
+      {
+        "id": "83730102",
+        "name": "绝命花妖"
+      },
+      {
+        "id": "84620101",
+        "name": "宿敌"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 5.01,
+      "pick_rate": 0,
+      "win_rate": 0.0851,
+      "top4_rate": 0.3617,
+      "sample_count": 94
+    },
+    "source_url": "https://www.dataj.cc/comp/103",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/103?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "cf47d85e69c561c2563614d97838f273e992f5bd8c98b804ef0f3ced48d95aac",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "班克斯的魔法帽",
+      "虚空之杖"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_106",
+    "name": "主宰女警",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "2510",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "sharp_blade",
+          "runaanshurricane",
+          "guinsoosrageblade"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4510",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "lastwhisper",
+          "spear_of_shojin",
+          "infinityedge"
+        ],
+        "source_position": "4,3"
+      },
+      {
+        "champion_id": "2500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "warmogsarmor",
+          "ironwill",
+          "redemption"
+        ],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "2502",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "sunfire_cape",
+          "warmogsarmor",
+          "ironwill"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "4503",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,7"
+      },
+      {
+        "champion_id": "3508",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "3501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,6"
+      },
+      {
+        "champion_id": "1501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,5"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83710102",
+        "name": "主宰"
+      },
+      {
+        "id": "83750102",
+        "name": "猎人"
+      },
+      {
+        "id": "83930101",
+        "name": "花仙子"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 4.32,
+      "pick_rate": 0.16,
+      "win_rate": 0.1005,
+      "top4_rate": 0.5363,
+      "sample_count": 3802
+    },
+    "source_url": "https://www.dataj.cc/comp/106",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/106?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "73d56ea25793cba37f0e4ea4f87120cabc25371141b4d8047600209be5da71a7",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_108",
+    "name": "护卫豹轮",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4510",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "sharp_blade",
+          "spear_of_shojin",
+          "infinityedge"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "4507",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "jeweled_gauntlet",
+          "guinsoosrageblade"
+        ],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "4502",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "warmogsarmor",
+          "ironwill",
+          "fimbulwinter"
+        ],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "5454",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4503",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "warmogsarmor",
+          "ironwill",
+          "fimbulwinter"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3512",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,3"
+      },
+      {
+        "champion_id": "2503",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,2"
+      },
+      {
+        "champion_id": "1501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,1"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "84700101",
+        "name": "地狱火"
+      },
+      {
+        "id": "83740101",
+        "name": "护卫"
+      },
+      {
+        "id": "83930101",
+        "name": "花仙子"
+      },
+      {
+        "id": "83750101",
+        "name": "猎人"
+      },
+      {
+        "id": "83700101",
+        "name": "魔战士"
+      },
+      {
+        "id": "84800101",
+        "name": "神谕"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      },
+      {
+        "id": "83720101",
+        "name": "重装战士"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      },
+      {
+        "id": "83980101",
+        "name": "帝王斑蝶"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 4.26,
+      "pick_rate": 0.01,
+      "win_rate": 0.133,
+      "top4_rate": 0.5213,
+      "sample_count": 188
+    },
+    "source_url": "https://www.dataj.cc/comp/108",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/108?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "13198c8be5eef9898db69f625370aa8371dd0bc50901916112500b78dce66833",
+    "identity_mapping": [
+      {
+        "source_id": "3513",
+        "target_id": "3512",
+        "name": "克格莫",
+        "basis": "unique exact Chinese name within pinned S18 manifest"
+      }
+    ],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "强袭者的链枷"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_109",
+    "name": "皎月螳螂",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3506",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "nashors_tooth",
+          "jeweled_gauntlet",
+          "quicksilver"
+        ],
+        "source_position": "1,7"
+      },
+      {
+        "champion_id": "3505",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "edge_of_night",
+          "jeweled_gauntlet",
+          "hand_of_justice"
+        ],
+        "source_position": "2,6"
+      },
+      {
+        "champion_id": "3500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,6"
+      },
+      {
+        "champion_id": "2504",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [],
+        "source_position": "1,2"
+      },
+      {
+        "champion_id": "5456",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,1"
+      },
+      {
+        "champion_id": "4509",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "3512",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,6"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83720102",
+        "name": "重装战士"
+      },
+      {
+        "id": "83870102",
+        "name": "月蚀骑士"
+      },
+      {
+        "id": "84800101",
+        "name": "神谕"
+      },
+      {
+        "id": "83980101",
+        "name": "帝王斑蝶"
+      },
+      {
+        "id": "84620101",
+        "name": "宿敌"
+      },
+      {
+        "id": "83960101",
+        "name": "月华神女"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 5.21,
+      "pick_rate": 0.01,
+      "win_rate": 0.0633,
+      "top4_rate": 0.39,
+      "sample_count": 300
+    },
+    "source_url": "https://www.dataj.cc/comp/109",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/109?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "a7135484438cc4cc4d4cdb37a6cc19ad8bdac2ffc83dc0a9678e3f576078d63d",
+    "identity_mapping": [
+      {
+        "source_id": "2515",
+        "target_id": "2504",
+        "name": "伊莉丝",
+        "basis": "unique exact Chinese name within pinned S18 manifest"
+      },
+      {
+        "source_id": "3513",
+        "target_id": "3512",
+        "name": "克格莫",
+        "basis": "unique exact Chinese name within pinned S18 manifest"
+      }
+    ],
+    "excluded_summons": [],
+    "unmapped_equipment": [],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_111",
+    "name": "神谕狐狸",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4511",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "jeweled_gauntlet"
+        ],
+        "source_position": "4,3"
+      },
+      {
+        "champion_id": "4501",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "jeweled_gauntlet",
+          "morellonomicon"
+        ],
+        "source_position": "3,4"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "ironwill",
+          "warmogsarmor",
+          "fimbulwinter"
+        ],
+        "source_position": "2,4"
+      },
+      {
+        "champion_id": "4505",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "5451",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "3512",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "1511",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "1510",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,5"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "84800103",
+        "name": "神谕"
+      },
+      {
+        "id": "83780101",
+        "name": "灵魂莲华"
+      },
+      {
+        "id": "85100101",
+        "name": "法师"
+      },
+      {
+        "id": "83720101",
+        "name": "重装战士"
+      },
+      {
+        "id": "83840101",
+        "name": "宝石骑士"
+      },
+      {
+        "id": "83980101",
+        "name": "帝王斑蝶"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "55",
+        "type": "equip",
+        "value": "41820",
+        "tag": ""
+      }
+    ],
+    "meta_stats": {
+      "avg_placement": 4.84,
+      "pick_rate": 0.04,
+      "win_rate": 0.11380000000000001,
+      "top4_rate": 0.441,
+      "sample_count": 975
+    },
+    "source_url": "https://www.dataj.cc/comp/111",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/111?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "99e31fd64d70d0ef0bfac20c8f6c2f773e380251f08904bcc0c27693374f02f3",
+    "identity_mapping": [
+      {
+        "source_id": "3513",
+        "target_id": "3512",
+        "name": "克格莫",
+        "basis": "unique exact Chinese name within pinned S18 manifest"
+      }
+    ],
+    "excluded_summons": [
+      "小型石甲虫"
+    ],
+    "unmapped_equipment": [
+      "班克斯的魔法帽",
+      "神谕纹章",
+      "虚空之杖"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": [
+      "神谕纹章"
+    ]
+  },
+  {
+    "id": "dataj_18_4_extra_112",
+    "name": "地狱火95",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4510",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "red_buff",
+          "spear_of_shojin"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "5454",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "infinityedge",
+          "lastwhisper",
+          "spear_of_shojin"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "5453",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "hand_of_justice",
+          "edge_of_night"
+        ],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "4503",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "5451",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,6"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "2503",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,7"
+      },
+      {
+        "champion_id": "1507",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,6"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "84700103",
+        "name": "地狱火"
+      },
+      {
+        "id": "83750101",
+        "name": "猎人"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      },
+      {
+        "id": "83720101",
+        "name": "重装战士"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      },
+      {
+        "id": "83840101",
+        "name": "宝石骑士"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "53",
+        "type": "equip",
+        "value": "41806",
+        "tag": ""
+      }
+    ],
+    "meta_stats": {
+      "avg_placement": 3.95,
+      "pick_rate": 0.18,
+      "win_rate": 0.2245,
+      "top4_rate": 0.5909,
+      "sample_count": 4155
+    },
+    "source_url": "https://www.dataj.cc/comp/112",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/112?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "7cd09e62c8a959021d4f8fa8af8e12604c118e70b644a9eb61467e81c6600075",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "冕卫",
+      "地狱火纹章",
+      "班克斯的魔法帽"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": [
+      "地狱火纹章"
+    ]
+  },
+  {
+    "id": "dataj_18_4_extra_113",
+    "name": "古纳拉95",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "5456",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "jeweled_gauntlet",
+          "nashors_tooth",
+          "spear_of_shojin"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "5458",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "lastwhisper",
+          "steraksgage",
+          "infinityedge"
+        ],
+        "source_position": "2,2"
+      },
+      {
+        "champion_id": "5452",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "titans_resolve",
+          "steraksgage",
+          "bloodthirster"
+        ],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "warmogsarmor",
+          "ironwill",
+          "fimbulwinter"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "5451",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "3506",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "3500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,2"
+      },
+      {
+        "champion_id": "2501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,6"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83720102",
+        "name": "重装战士"
+      },
+      {
+        "id": "83920101",
+        "name": "永恒之森"
+      },
+      {
+        "id": "84660101",
+        "name": "峡谷野怪"
+      },
+      {
+        "id": "85200101",
+        "name": "斗士"
+      },
+      {
+        "id": "83870101",
+        "name": "月蚀骑士"
+      },
+      {
+        "id": "83840101",
+        "name": "宝石骑士"
+      },
+      {
+        "id": "83850101",
+        "name": "顶级掠食者"
+      },
+      {
+        "id": "83960101",
+        "name": "月华神女"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 4.17,
+      "pick_rate": 0.12,
+      "win_rate": 0.2078,
+      "top4_rate": 0.5485,
+      "sample_count": 2835
+    },
+    "source_url": "https://www.dataj.cc/comp/113",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/113?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "4e90d869af97a9f228207920f03117027291fbc1b4fe4e72fe480f8557f7a430",
+    "identity_mapping": [],
+    "excluded_summons": [
+      "石皮树",
+      "生命花"
+    ],
+    "unmapped_equipment": [],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_114",
+    "name": "5迅射月男",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4506",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "edge_of_night",
+          "giant_slayer"
+        ],
+        "source_position": "3,1"
+      },
+      {
+        "champion_id": "4503",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "ironwill",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "4509",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "infinityedge",
+          "runaanshurricane",
+          "sharp_blade"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "fimbulwinter"
+        ],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "3509",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,2"
+      },
+      {
+        "champion_id": "3506",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,4"
+      },
+      {
+        "champion_id": "1509",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,3"
+      },
+      {
+        "champion_id": "1507",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,4"
+      },
+      {
+        "champion_id": "1501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,5"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83830103",
+        "name": "迅捷射手"
+      },
+      {
+        "id": "84660101",
+        "name": "峡谷野怪"
+      },
+      {
+        "id": "84700101",
+        "name": "地狱火"
+      },
+      {
+        "id": "83930101",
+        "name": "花仙子"
+      },
+      {
+        "id": "83900101",
+        "name": "狂战士"
+      },
+      {
+        "id": "83870101",
+        "name": "月蚀骑士"
+      },
+      {
+        "id": "83720101",
+        "name": "重装战士"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "59",
+        "type": "equip",
+        "value": "41815",
+        "tag": ""
+      }
+    ],
+    "meta_stats": {
+      "avg_placement": 4.4,
+      "pick_rate": 0.02,
+      "win_rate": 0.09230000000000001,
+      "top4_rate": 0.5055,
+      "sample_count": 455
+    },
+    "source_url": "https://www.dataj.cc/comp/114",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/114?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "be619e3caf8a33b449d1cf8c8b17f57324328ff8b8e2ce21f226d32bf8c8ae20",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "薄暮法袍",
+      "迅捷射手纹章",
+      "适应性头盔"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": [
+      "迅捷射手纹章"
+    ]
+  },
+  {
+    "id": "dataj_18_4_extra_117",
+    "name": "6主宰Flex",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4512",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "archangels_staff",
+          "archangels_staff"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "4507",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "guinsoosrageblade",
+          "archangels_staff"
+        ],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "4503",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "warmogsarmor",
+          "ironwill"
+        ],
+        "source_position": "1,6"
+      },
+      {
+        "champion_id": "5450",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "2502",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,1"
+      },
+      {
+        "champion_id": "2500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "1501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,2"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83710103",
+        "name": "主宰"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      },
+      {
+        "id": "83990101",
+        "name": "荆棘之兴"
+      },
+      {
+        "id": "84600101",
+        "name": "远古树精"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "52",
+        "type": "hex",
+        "value": "20586",
+        "tag": ""
+      }
+    ],
+    "meta_stats": {
+      "avg_placement": 4.61,
+      "pick_rate": 0.55,
+      "win_rate": 0.10279999999999999,
+      "top4_rate": 0.4768,
+      "sample_count": 13038
+    },
+    "source_url": "https://www.dataj.cc/comp/117",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/117?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "886932c1925dd58bdba6ec315658399623f829d78af35499bb1c13f5ffb8fd2c",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "冕卫",
+      "海克斯科技枪刃",
+      "虚空之杖"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": [
+      "炽天使之拥"
+    ]
+  },
+  {
+    "id": "dataj_18_4_extra_119",
+    "name": "神谕大嘴",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3512",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "infinityedge",
+          "sharp_blade",
+          "giant_slayer"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "fimbulwinter",
+          "ironwill"
+        ],
+        "source_position": "1,7"
+      },
+      {
+        "champion_id": "3503",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [],
+        "source_position": "1,1"
+      },
+      {
+        "champion_id": "3500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,6"
+      },
+      {
+        "champion_id": "4501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "morellonomicon",
+          "jeweled_gauntlet"
+        ],
+        "source_position": "2,7"
+      },
+      {
+        "champion_id": "2514",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,6"
+      },
+      {
+        "champion_id": "1511",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,1"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "84800104",
+        "name": "神谕"
+      },
+      {
+        "id": "84660101",
+        "name": "峡谷野怪"
+      },
+      {
+        "id": "83720101",
+        "name": "重装战士"
+      },
+      {
+        "id": "83980101",
+        "name": "帝王斑蝶"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 5.5,
+      "pick_rate": 0,
+      "win_rate": 0.0408,
+      "top4_rate": 0.3061,
+      "sample_count": 98
+    },
+    "source_url": "https://www.dataj.cc/comp/119",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/119?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "3b0fd685a1ec3baaeff7e9e3f2765df4d985cd52f79d072a6b7fb7b7757e1db6",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "海克斯科技枪刃",
+      "薄暮法袍"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_120",
+    "name": "黑暗仪式蜘蛛",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "2504",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "ironwill",
+          "titans_resolve",
+          "guinsoosrageblade"
+        ],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "4501",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "morellonomicon"
+        ],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "3511",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "jeweled_gauntlet",
+          "spear_of_shojin"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "3506",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "5451",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "5456",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,6"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,4"
+      },
+      {
+        "champion_id": "1501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,2"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83720103",
+        "name": "重装战士"
+      },
+      {
+        "id": "83770101",
+        "name": "魔女"
+      },
+      {
+        "id": "85100101",
+        "name": "法师"
+      },
+      {
+        "id": "83870101",
+        "name": "月蚀骑士"
+      },
+      {
+        "id": "83840101",
+        "name": "宝石骑士"
+      },
+      {
+        "id": "83960101",
+        "name": "月华神女"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "51",
+        "type": "hex",
+        "value": "20778",
+        "tag": ""
+      }
+    ],
+    "meta_stats": {
+      "avg_placement": 4.75,
+      "pick_rate": 0.11,
+      "win_rate": 0.12789999999999999,
+      "top4_rate": 0.46409999999999996,
+      "sample_count": 2674
+    },
+    "source_url": "https://www.dataj.cc/comp/120",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/120?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "3e6eb7bd07823069cc9e232c85d5c243cd33c09251d8210df6a09c266a1b53b7",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "海克斯科技枪刃",
+      "虚空之杖"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": [
+      "黑暗仪式"
+    ]
+  },
+  {
+    "id": "dataj_18_4_extra_121",
+    "name": "赌沙皇",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3510",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "guinsoosrageblade"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4512",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "morellonomicon"
+        ],
+        "source_position": "4,3"
+      },
+      {
+        "champion_id": "3515",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "ironwill",
+          "warmogsarmor",
+          "redemption"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "4513",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "3502",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "2514",
+        "position": "back",
+        "is_core": false,
+        "target_star": 3,
+        "recommended_item_ids": [],
+        "source_position": "3,4"
+      },
+      {
+        "champion_id": "1512",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,7"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83760101",
+        "name": "约德尔人"
+      },
+      {
+        "id": "83890101",
+        "name": "裁决使"
+      },
+      {
+        "id": "85100101",
+        "name": "法师"
+      },
+      {
+        "id": "84510101",
+        "name": "黑荆棘"
+      },
+      {
+        "id": "83740101",
+        "name": "护卫"
+      },
+      {
+        "id": "83730102",
+        "name": "绝命花妖"
+      },
+      {
+        "id": "83910101",
+        "name": "召唤师"
+      },
+      {
+        "id": "83990101",
+        "name": "荆棘之兴"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 4.83,
+      "pick_rate": 0.13,
+      "win_rate": 0.07980000000000001,
+      "top4_rate": 0.4268,
+      "sample_count": 3156
+    },
+    "source_url": "https://www.dataj.cc/comp/121",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/121?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "19180b63c72220f9e8d896e68115b5450a2a82f649c56a28502eac0289e06ecf",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "海克斯科技枪刃",
+      "班克斯的魔法帽",
+      "虚空之杖"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_122",
+    "name": "赌小法",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "1512",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "jeweled_gauntlet"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "2501",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "1500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "5456",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "4511",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "3502",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3511",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "morellonomicon",
+          "spear_of_shojin"
+        ],
+        "source_position": "4,3"
+      },
+      {
+        "champion_id": "2511",
+        "position": "back",
+        "is_core": false,
+        "target_star": 3,
+        "recommended_item_ids": [],
+        "source_position": "3,4"
+      },
+      {
+        "champion_id": "1504",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,6"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "85100103",
+        "name": "法师"
+      },
+      {
+        "id": "83920101",
+        "name": "永恒之森"
+      },
+      {
+        "id": "85200101",
+        "name": "斗士"
+      },
+      {
+        "id": "84510101",
+        "name": "黑荆棘"
+      },
+      {
+        "id": "83740101",
+        "name": "护卫"
+      },
+      {
+        "id": "83730101",
+        "name": "绝命花妖"
+      },
+      {
+        "id": "83960101",
+        "name": "月华神女"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 5.95,
+      "pick_rate": 0.01,
+      "win_rate": 0.024,
+      "top4_rate": 0.22219999999999998,
+      "sample_count": 333
+    },
+    "source_url": "https://www.dataj.cc/comp/122",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/122?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "10b5048d410d7d715803c527ba7c096f9a60c600636fc9edd2b1f2c3e827b158",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "冕卫",
+      "海克斯科技枪刃",
+      "蓝霸符",
+      "虚空之杖"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_83",
+    "name": "重装豹女",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4507",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "guinsoosrageblade",
+          "jeweled_gauntlet"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4501",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "morellonomicon"
+        ],
+        "source_position": "2,4"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "ironwill",
+          "warmogsarmor",
+          "fimbulwinter"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3501",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,7"
+      },
+      {
+        "champion_id": "5451",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "3506",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,6"
+      },
+      {
+        "champion_id": "3512",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,2"
+      },
+      {
+        "champion_id": "1501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83720102",
+        "name": "前卫"
+      },
+      {
+        "id": "84800102",
+        "name": "神谕者"
+      },
+      {
+        "id": "83700101",
+        "name": "魔战士"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      },
+      {
+        "id": "83840101",
+        "name": "宝石骑士"
+      },
+      {
+        "id": "83980101",
+        "name": "腐蚀巨口"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 5.53,
+      "pick_rate": 0,
+      "win_rate": 0.0533,
+      "top4_rate": 0.2667,
+      "sample_count": 75
+    },
+    "source_url": "https://www.dataj.cc/comp/83",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/83?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "1eec924a1c038b51c822aa755e77d326ece0355bc6cbdd021d399995a3522828",
+    "identity_mapping": [
+      {
+        "source_id": "4514",
+        "target_id": "4501",
+        "name": "莫甘娜",
+        "basis": "unique exact Chinese name within pinned S18 manifest"
+      }
+    ],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "班克斯的魔法帽",
+      "蓝霸符",
+      "虚空之杖"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_84",
+    "name": "莲华阿狸",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4511",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "spear_of_shojin",
+          "nashors_tooth",
+          "jeweled_gauntlet"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4510",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "infinityedge",
+          "spear_of_shojin",
+          "lastwhisper"
+        ],
+        "source_position": "4,2"
+      },
+      {
+        "champion_id": "5454",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "infinityedge",
+          "spear_of_shojin",
+          "red_buff"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "4505",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "redemption",
+          "warmogsarmor",
+          "ironwill"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "5452",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "4512",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,3"
+      },
+      {
+        "champion_id": "3501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "2505",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "1510",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,4"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83780102",
+        "name": "灵魂莲华"
+      },
+      {
+        "id": "85200101",
+        "name": "斗士"
+      },
+      {
+        "id": "85100101",
+        "name": "法师"
+      },
+      {
+        "id": "83750101",
+        "name": "猎人"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      },
+      {
+        "id": "83910101",
+        "name": "召唤师"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      },
+      {
+        "id": "83990101",
+        "name": "荆棘之兴"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 4.7,
+      "pick_rate": 0.21,
+      "win_rate": 0.1585,
+      "top4_rate": 0.4532,
+      "sample_count": 5011
+    },
+    "source_url": "https://www.dataj.cc/comp/84",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/84?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "2f744a8788899c8f29c1f7790655ef701173d13e2f5c84615ccc35d64f7225ca",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "虚空之杖"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_85",
+    "name": "裁决芸阿娜",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "2509",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "spear_of_shojin",
+          "sharp_blade"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "2501",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "ironwill",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "4505",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "sunfire_cape",
+          "warmogsarmor"
+        ],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "4508",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "spear_of_shojin",
+          "red_buff",
+          "lastwhisper"
+        ],
+        "source_position": "4,2"
+      },
+      {
+        "champion_id": "4513",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "4511",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "3510",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,3"
+      },
+      {
+        "champion_id": "2511",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,6"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83890103",
+        "name": "裁决使"
+      },
+      {
+        "id": "83780101",
+        "name": "莲华"
+      },
+      {
+        "id": "83920101",
+        "name": "永恒之森"
+      },
+      {
+        "id": "85200101",
+        "name": "斗士"
+      },
+      {
+        "id": "85100101",
+        "name": "法师"
+      },
+      {
+        "id": "83730101",
+        "name": "绝命花妖"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 3.76,
+      "pick_rate": 0.01,
+      "win_rate": 0.2,
+      "top4_rate": 0.6570999999999999,
+      "sample_count": 140
+    },
+    "source_url": "https://www.dataj.cc/comp/85",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/85?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "f5d5f0ca72ed948978349347fce79a9cac5567a180544b36659f18ef69943ab2",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "强袭者的链枷",
+      "薄暮法袍"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_86",
+    "name": "剑圣大嘴",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3507",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "titans_resolve",
+          "edge_of_night",
+          "guinsoosrageblade"
+        ],
+        "source_position": "3,1"
+      },
+      {
+        "champion_id": "3512",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "infinityedge",
+          "red_buff",
+          "spear_of_shojin"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "3503",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "redemption",
+          "warmogsarmor",
+          "ironwill"
+        ],
+        "source_position": "1,2"
+      },
+      {
+        "champion_id": "4507",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,2"
+      },
+      {
+        "champion_id": "4505",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "3501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "2513",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "2505",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,4"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83700103",
+        "name": "魔战士"
+      },
+      {
+        "id": "83780101",
+        "name": "灵魂莲华"
+      },
+      {
+        "id": "85200101",
+        "name": "斗士"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      },
+      {
+        "id": "83980101",
+        "name": "帝王斑蝶"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 5.07,
+      "pick_rate": 0.01,
+      "win_rate": 0.0252,
+      "top4_rate": 0.3962,
+      "sample_count": 159
+    },
+    "source_url": "https://www.dataj.cc/comp/86",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/86?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "a41295a46b82913fe3deaa0d1ec76175ef51fbea994872953ca746c288f64010",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_90",
+    "name": "裁决奶妈",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4513",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "nashors_tooth",
+          "spear_of_shojin"
+        ],
+        "source_position": "4,3"
+      },
+      {
+        "champion_id": "4512",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "spear_of_shojin"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4504",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "redemption",
+          "warmogsarmor",
+          "ironwill"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "5453",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "3,3"
+      },
+      {
+        "champion_id": "5457",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "4503",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "3510",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "3502",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "3,4"
+      },
+      {
+        "champion_id": "2505",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,4"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83890102",
+        "name": "裁决使"
+      },
+      {
+        "id": "83910102",
+        "name": "召唤师"
+      },
+      {
+        "id": "84700101",
+        "name": "地狱火"
+      },
+      {
+        "id": "84510101",
+        "name": "黑荆棘"
+      },
+      {
+        "id": "83730102",
+        "name": "绝命花妖"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      },
+      {
+        "id": "84610101",
+        "name": "翠神"
+      },
+      {
+        "id": "83990101",
+        "name": "荆棘之兴"
+      },
+      {
+        "id": "83790101",
+        "name": "魔岩巨兽"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "58",
+        "type": "equip",
+        "value": "41818",
+        "tag": ""
+      }
+    ],
+    "meta_stats": {
+      "avg_placement": 5.14,
+      "pick_rate": 0.1,
+      "win_rate": 0.09570000000000001,
+      "top4_rate": 0.38420000000000004,
+      "sample_count": 2267
+    },
+    "source_url": "https://www.dataj.cc/comp/90",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/90?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "7e0eecf48864ee3c974294d6737d5d1fd0ed5217e8f42c43cf58083ee3ddb37a",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "班克斯的魔法帽",
+      "虚空之杖",
+      "裁决使纹章"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": [
+      "裁决使纹章"
+    ]
+  },
+  {
+    "id": "dataj_18_4_extra_91",
+    "name": "永森95",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4508",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "sharp_blade",
+          "spear_of_shojin"
+        ],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "5455",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "runaanshurricane",
+          "runaanshurricane",
+          "guinsoosrageblade"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "5457",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "5453",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,4"
+      },
+      {
+        "champion_id": "5451",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "5452",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,2"
+      },
+      {
+        "champion_id": "5450",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "4503",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,2"
+      },
+      {
+        "champion_id": "2501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83920101",
+        "name": "永恒之森"
+      },
+      {
+        "id": "83890101",
+        "name": "裁决使"
+      },
+      {
+        "id": "84700101",
+        "name": "地狱火"
+      },
+      {
+        "id": "85200101",
+        "name": "斗士"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      },
+      {
+        "id": "83840101",
+        "name": "宝石骑士"
+      },
+      {
+        "id": "84610101",
+        "name": "翠神"
+      },
+      {
+        "id": "84650101",
+        "name": "赏金猎人"
+      },
+      {
+        "id": "84600101",
+        "name": "远古树精"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 4.68,
+      "pick_rate": 0.01,
+      "win_rate": 0.10980000000000001,
+      "top4_rate": 0.474,
+      "sample_count": 173
+    },
+    "source_url": "https://www.dataj.cc/comp/91",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/91?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "8d54fdce9f6e7340d9e2017a09e8acf88dfded49938279b4facef8e49c92528b",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "强袭者的链枷",
+      "薄暮法袍"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_93",
+    "name": "世纪和解",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3504",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "guinsoosrageblade",
+          "titans_resolve",
+          "edge_of_night"
+        ],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "3505",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "hand_of_justice",
+          "edge_of_night"
+        ],
+        "source_position": "2,4"
+      },
+      {
+        "champion_id": "4509",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "4508",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "3506",
+        "position": "front",
+        "is_core": false,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "ironwill",
+          "sunfire_cape"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "warmogsarmor",
+          "ironwill",
+          "redemption"
+        ],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "2511",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,1"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83920101",
+        "name": "永恒之森"
+      },
+      {
+        "id": "84620102",
+        "name": "宿敌"
+      },
+      {
+        "id": "83870101",
+        "name": "月蚀骑士"
+      },
+      {
+        "id": "83720101",
+        "name": "重装战士"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 5.05,
+      "pick_rate": 0.02,
+      "win_rate": 0.060700000000000004,
+      "top4_rate": 0.37729999999999997,
+      "sample_count": 379
+    },
+    "source_url": "https://www.dataj.cc/comp/93",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/93?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "5813b90d59298dc70991ea59338555b30299df4178fb707a2b700514c73f04e9",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "班克斯的魔法帽",
+      "薄暮法袍"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_94",
+    "name": "召唤双鸡",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3510",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "giant_slayer",
+          "guinsoosrageblade"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "3509",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "giant_slayer",
+          "sharp_blade",
+          "guinsoosrageblade"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4512",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "spear_of_shojin",
+          "morellonomicon"
+        ],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "3503",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "warmogsarmor",
+          "redemption",
+          "ironwill"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3505",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "3,4"
+      },
+      {
+        "champion_id": "2500",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "3,6"
+      },
+      {
+        "champion_id": "1504",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "3,5"
+      },
+      {
+        "champion_id": "2505",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "3,3"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "84660101",
+        "name": "峡谷野怪"
+      },
+      {
+        "id": "83910102",
+        "name": "召唤师"
+      },
+      {
+        "id": "85200101",
+        "name": "斗士"
+      },
+      {
+        "id": "84510101",
+        "name": "黑荆棘"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      },
+      {
+        "id": "83990101",
+        "name": "荆棘之兴"
+      },
+      {
+        "id": "84620101",
+        "name": "宿敌"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 6.56,
+      "pick_rate": 0,
+      "win_rate": 0.0625,
+      "top4_rate": 0.25,
+      "sample_count": 16
+    },
+    "source_url": "https://www.dataj.cc/comp/94",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/94?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "d9c8e38fae9634524f575fb49d42657d3440ec11851a4924c8a3e6780a10ead2",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "班克斯的魔法帽",
+      "虚空之杖",
+      "阿尔法印记"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_95",
+    "name": "月男Flex",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "4509",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "sharp_blade",
+          "guinsoosrageblade",
+          "runaanshurricane"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "4512",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "spear_of_shojin",
+          "jeweled_gauntlet"
+        ],
+        "source_position": "4,6"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "sunfire_cape",
+          "fimbulwinter"
+        ],
+        "source_position": "2,5"
+      },
+      {
+        "champion_id": "4504",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "warmogsarmor",
+          "ironwill",
+          "ironwill"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "3509",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "3506",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,4"
+      },
+      {
+        "champion_id": "3503",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "3,4"
+      },
+      {
+        "champion_id": "1504",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,3"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "84660101",
+        "name": "峡谷野怪"
+      },
+      {
+        "id": "85200101",
+        "name": "斗士"
+      },
+      {
+        "id": "84510101",
+        "name": "黑荆棘"
+      },
+      {
+        "id": "83830101",
+        "name": "迅捷射手"
+      },
+      {
+        "id": "83870101",
+        "name": "月蚀骑士"
+      },
+      {
+        "id": "83910101",
+        "name": "召唤师"
+      },
+      {
+        "id": "83720101",
+        "name": "重装战士"
+      },
+      {
+        "id": "83990101",
+        "name": "荆棘之兴"
+      },
+      {
+        "id": "83790101",
+        "name": "魔岩巨兽"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 4.8,
+      "pick_rate": 1.18,
+      "win_rate": 0.0834,
+      "top4_rate": 0.44780000000000003,
+      "sample_count": 27703
+    },
+    "source_url": "https://www.dataj.cc/comp/95",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/95?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "7e103a8aa6107891825484c8420bdbf306de5da2b38ee268473888f257f90ef2",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "薄暮法袍",
+      "虚空之杖"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_96",
+    "name": "召唤鸡哥",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3509",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "guinsoosrageblade",
+          "runaanshurricane",
+          "sharp_blade"
+        ],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "4509",
+        "position": "back",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "infinityedge",
+          "guinsoosrageblade",
+          "sharp_blade"
+        ],
+        "source_position": "4,2"
+      },
+      {
+        "champion_id": "3503",
+        "position": "front",
+        "is_core": true,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "4505",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "sunfire_cape",
+          "warmogsarmor"
+        ],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "4512",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,3"
+      },
+      {
+        "champion_id": "4500",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "3506",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "2505",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,2"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "84660101",
+        "name": "峡谷野怪"
+      },
+      {
+        "id": "83910102",
+        "name": "召唤师"
+      },
+      {
+        "id": "85200101",
+        "name": "斗士"
+      },
+      {
+        "id": "83830101",
+        "name": "迅捷射手"
+      },
+      {
+        "id": "83870101",
+        "name": "月蚀骑士"
+      },
+      {
+        "id": "83720101",
+        "name": "重装战士"
+      },
+      {
+        "id": "83990101",
+        "name": "荆棘之兴"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 6.73,
+      "pick_rate": 0.01,
+      "win_rate": 0.0149,
+      "top4_rate": 0.1343,
+      "sample_count": 134
+    },
+    "source_url": "https://www.dataj.cc/comp/96",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/96?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "8fb3f6b59b45ef21b8583524dcc9d606aa0d477e8a2a6a7f7bc4a503fed747a2",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "薄暮法袍"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  },
+  {
+    "id": "dataj_18_4_extra_97",
+    "name": "花仙狮子狗",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3504",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "edge_of_night",
+          "guinsoosrageblade"
+        ],
+        "source_position": "2,7"
+      },
+      {
+        "champion_id": "3508",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "guinsoosrageblade",
+          "runaanshurricane"
+        ],
+        "source_position": "4,6"
+      },
+      {
+        "champion_id": "3515",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,5"
+      },
+      {
+        "champion_id": "3501",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,3"
+      },
+      {
+        "champion_id": "4510",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "spear_of_shojin",
+          "lastwhisper",
+          "red_buff"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "4502",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,1"
+      },
+      {
+        "champion_id": "1501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "1,6"
+      },
+      {
+        "champion_id": "1503",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "3,2"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83760101",
+        "name": "约德尔人"
+      },
+      {
+        "id": "83740101",
+        "name": "护卫"
+      },
+      {
+        "id": "83930101",
+        "name": "花仙子"
+      },
+      {
+        "id": "83750101",
+        "name": "猎人"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      },
+      {
+        "id": "84620101",
+        "name": "宿敌"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "57",
+        "type": "equip",
+        "value": "41804",
+        "tag": ""
+      }
+    ],
+    "meta_stats": {
+      "avg_placement": 5.73,
+      "pick_rate": 0.01,
+      "win_rate": 0.085,
+      "top4_rate": 0.27449999999999997,
+      "sample_count": 153
+    },
+    "source_url": "https://www.dataj.cc/comp/97",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/97?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "37cd02b28f498abd671e9c8797800d9fdb7b11bc147e7073184ff1e5db738b1d",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "海克斯科技枪刃",
+      "花仙子纹章"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": [
+      "花仙子纹章"
+    ]
+  },
+  {
+    "id": "dataj_18_4_extra_98",
+    "name": "花仙小炮",
+    "season": "S18",
+    "version": "18.4",
+    "champions": [
+      {
+        "champion_id": "3508",
+        "position": "back",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "guinsoosrageblade",
+          "runaanshurricane"
+        ],
+        "source_position": "4,7"
+      },
+      {
+        "champion_id": "3515",
+        "position": "front",
+        "is_core": true,
+        "target_star": 3,
+        "recommended_item_ids": [
+          "redemption",
+          "ironwill",
+          "warmogsarmor"
+        ],
+        "source_position": "1,4"
+      },
+      {
+        "champion_id": "4510",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [
+          "infinityedge",
+          "lastwhisper",
+          "red_buff"
+        ],
+        "source_position": "4,5"
+      },
+      {
+        "champion_id": "4502",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,3"
+      },
+      {
+        "champion_id": "3501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,5"
+      },
+      {
+        "champion_id": "1509",
+        "position": "back",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "4,1"
+      },
+      {
+        "champion_id": "1503",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,2"
+      },
+      {
+        "champion_id": "1501",
+        "position": "front",
+        "is_core": false,
+        "target_star": 2,
+        "recommended_item_ids": [],
+        "source_position": "2,4"
+      }
+    ],
+    "traits": [],
+    "source_traits": [
+      {
+        "id": "83930102",
+        "name": "花仙子"
+      },
+      {
+        "id": "83760101",
+        "name": "约德尔人"
+      },
+      {
+        "id": "83740101",
+        "name": "护卫"
+      },
+      {
+        "id": "83750101",
+        "name": "猎人"
+      },
+      {
+        "id": "83970101",
+        "name": "野兽之灵"
+      },
+      {
+        "id": "83710101",
+        "name": "主宰"
+      }
+    ],
+    "conditions": [],
+    "meta_stats": {
+      "avg_placement": 5.74,
+      "pick_rate": 0.01,
+      "win_rate": 0.055999999999999994,
+      "top4_rate": 0.28,
+      "sample_count": 250
+    },
+    "source_url": "https://www.dataj.cc/comp/98",
+    "source_data_url": "https://www.dataj.cc/api/web/comp/98?setId=18&gameVersion=18.4",
+    "collected_at": "2026-12-02",
+    "verification_status": "source_snapshot_id_checked",
+    "source_sha256": "2047f706e323bed7247ac5385255af24bc3f3a861f848df7c35fe78e7b4b467a",
+    "identity_mapping": [],
+    "excluded_summons": [],
+    "unmapped_equipment": [
+      "海克斯科技枪刃"
+    ],
+    "limitations": [
+      "Source stats explicitly queried with gameVersion=18.4; roster/equipment catalog may be maintained across patches. No current-meta claim.",
+      "Equipment not present in local catalog excluded from item-fit score."
+    ],
+    "requirements": []
+  }
+]

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第11、12次采集 · 识别纠错台</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">校</span><div><p class="eyebrow">GOLDEN SPATULA / CAPTURE REVIEW</p><h1>识别纠错台 <span>11 / 12</span></h1></div></div>
+    <div class="header-actions"><span id="save-status" role="status">正在载入本机进度…</span><button id="reload" class="quiet">重新载入</button><button id="import" class="quiet">导入备份</button><a href="/api/export/csv" class="button quiet" id="export-csv">导出表格</a><a href="/api/export/json" class="button primary" id="export-json">导出备份 ↗</a><input type="file" id="import-file" accept="application/json,.json" hidden></div>
+  </header>
+
+  <section class="overview" aria-label="审核进度">
+    <div class="capture-tabs" id="capture-tabs"><button data-capture="capture11" class="active">第11次 <span>169 帧</span></button><button data-capture="capture12">第12次 <span>124 帧</span></button></div>
+    <div class="review-progress"><div><strong id="progress-label">0 / 3,006 已处理</strong><span id="progress-detail">修改逐框保存，可随时继续</span></div><progress id="progress" max="3006" value="0"></progress></div>
+    <button class="next-pending" id="next-pending">下一个未处理 →</button>
+  </section>
+
+  <main class="workspace" id="workspace" aria-busy="true">
+    <aside class="frame-sidebar panel" aria-label="截图列表">
+      <div class="sidebar-title"><strong>截图列表</strong><span id="frame-total">—</span></div>
+      <label class="sr-only" for="frame-search">搜索帧号</label><input id="frame-search" type="search" placeholder="搜索帧号，如 00037" autocomplete="off">
+      <label class="sr-only" for="frame-filter">筛选截图</label><select id="frame-filter"><option value="all">全部截图</option><option value="pending">含未处理目标</option><option value="suspect">有目视疑点</option><option value="edited">有纠错记录</option><option value="complete">已检查整图</option></select>
+      <nav id="frame-list" class="frame-list" aria-label="选择截图"></nav>
+    </aside>
+
+    <section class="review-area">
+      <div class="stage-heading"><div><p class="eyebrow" id="capture-label">第11次采集</p><h2 id="frame-name">正在载入…</h2></div><div class="frame-controls"><button id="prev-frame" title="上一帧（←）" aria-label="上一帧">←</button><span id="frame-position">—</span><button id="next-frame" title="下一帧（→）" aria-label="下一帧">→</button></div></div>
+      <div class="image-panel panel">
+        <div class="stage-toolbar"><span id="box-count">点击画面中的框，开始核对</span><div><label class="toggle"><input type="checkbox" id="show-boxes" checked> 显示框号</label><button id="draw-mode" class="small">＋ 补画漏检</button></div></div>
+        <div class="image-stage" id="image-stage"><img id="source-image" alt="当前帧原始截图" draggable="false"><svg id="overlay" aria-label="可点击并拖动的检测框" role="group"></svg><div id="loading-image">正在读取截图…</div></div>
+        <div class="stage-foot"><span id="stage-hint">点击选框 · 拖动移动 · 拖动角点调整大小</span><a id="original-link" target="_blank" rel="noopener">打开原图 ↗</a></div>
+      </div>
+
+      <section class="targets-panel panel" aria-label="当前截图目标">
+        <div class="targets-heading"><strong>本帧目标 <span id="record-count"></span></strong><label class="inline-select">筛选 <select id="record-filter"><option value="all">全部目标</option><option value="pending">未处理</option><option value="named">原预测有名字</option><option value="unknown">原预测 unknown</option><option value="changed">已改名 / 误检 / 改框</option><option value="suspect">有目视疑点</option></select></label></div>
+        <div id="record-list" class="record-list"></div>
+        <p id="empty-records" class="empty" hidden>当前筛选下没有目标。漏检的英雄可以在原图中补画。</p>
+      </section>
+
+      <section class="frame-completeness panel"><label><input type="checkbox" id="frame-complete"> 我已检查整张截图，确认没有待补画的漏检目标</label><span id="frame-review-status">整图完整性尚待检查</span></section>
+      <p class="scope-note">原始预测保留，修改单独保存。这两批继续作为测试集；确认名字与确认框边界分别记录。</p>
+    </section>
+
+    <aside class="inspector panel" aria-label="目标纠错">
+      <div class="inspector-heading"><div><p class="eyebrow">当前目标</p><h2 id="selected-title">选择一个框</h2></div><span id="decision-badge" class="badge">未处理</span></div>
+      <div class="crop-wrap"><canvas id="crop-canvas" width="540" height="380" aria-label="当前框放大裁剪"></canvas><p id="crop-empty">选择目标后显示放大裁剪</p></div>
+      <div class="prediction-line"><span>原始预测</span><strong id="original-name">—</strong><span id="original-score">—</span></div>
+      <p class="candidate-line" id="candidate-line">相似度不是正确概率。</p>
+      <p id="finding" class="finding" hidden></p>
+
+      <form id="review-form">
+        <fieldset id="review-fields" disabled>
+          <label class="field-label" for="decision">人工判定</label>
+          <select id="decision"><option value="pending">未处理</option><option value="hero">确认英雄身份</option><option value="uncertain">无法确认身份</option><option value="excluded">误检 / 非英雄</option></select>
+          <div id="name-fields"><label class="field-label" for="hero-name">正确名称</label><input id="hero-name" list="hero-options" placeholder="搜索名单，也可直接输入" autocomplete="off"><datalist id="hero-options"></datalist><button id="use-candidate" type="button" class="text-button" hidden>使用模型候选</button></div>
+          <div id="exclusion-fields" hidden><label class="field-label" for="exclusion-reason">排除原因</label><select id="exclusion-reason"><option value="误检">误检</option><option value="召唤物">召唤物</option><option value="小小英雄">小小英雄</option><option value="道具 / 装备">道具 / 装备</option><option value="重复框">重复框</option><option value="其他非英雄">其他非英雄</option></select></div>
+
+          <div class="geometry-heading"><label class="field-label">框坐标 <span>原图像素</span></label><button id="reset-box" type="button" class="text-button">恢复原框</button></div>
+          <div class="coordinates"><label>X1<input id="x1" type="number" min="0" step="1"></label><label>Y1<input id="y1" type="number" min="0" step="1"></label><label>X2<input id="x2" type="number" min="1" step="1"></label><label>Y2<input id="y2" type="number" min="1" step="1"></label></div>
+          <label class="box-approval"><input id="box-approved" type="checkbox"> 我已核对这个框的边界</label>
+          <label class="field-label" for="note">备注 <span>可选</span></label><textarea id="note" rows="2" maxlength="2000" placeholder="例如：被装备图标遮挡，身份待确认"></textarea>
+          <div class="save-actions"><button id="save-record" class="primary" type="submit">保存修改 <kbd>Ctrl S</kbd></button><button id="confirm-original" type="button">原名字正确 <kbd>A</kbd></button></div>
+          <button id="reset-record" type="button" class="reset-button">撤销本框全部修改</button>
+        </fieldset>
+      </form>
+      <p class="keyboard-hint"><kbd>J</kbd> / <kbd>K</kbd> 换目标　<kbd>←</kbd> / <kbd>→</kbd> 换帧</p>
+    </aside>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <div id="fatal" class="fatal" role="alert" hidden></div>
+</body>
+</html>

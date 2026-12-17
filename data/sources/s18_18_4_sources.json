@@ -6,8 +6,9 @@
     {
       "name": "金铲铲资料站英雄数据库",
       "url": "https://jcc.np5.top/tools/seasons/s18",
-      "usage": "英雄名称、费用、羁绊、技能名称和头像来源定位",
-      "collection_method": "公开 HTML 页面人工核验",
+      "versioned_data_url": "https://jcc.np5.top/season-assets/bbb320f66ce24f59a0440f447d369629/data/index.json?v=s18__18_18_4",
+      "usage": "英雄名称、稳定 ID、费用、羁绊、技能名称和 74 个商店识别原画模板",
+      "collection_method": "公开 HTML 页面人工核验，并将页面引用的版本化静态索引与原画保存为离线快照",
       "robots_note": "遵守 robots.txt，不访问其中禁止的 /api/ 路径"
     },
     {

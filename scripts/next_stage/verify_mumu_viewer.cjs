@@ -1,0 +1,55 @@
+const {chromium}=require('@playwright/test');
+const fs=require('fs');
+(async()=>{
+ const browser=await chromium.launch({headless:true,channel:'msedge'});
+ const page=await browser.newPage({viewport:{width:1440,height:1100}});const errors=[];
+ const base='http://127.0.0.1:8783';
+ const original=await (await page.request.get(base+'/api/state')).json();
+ const configFile='artifacts/mumu_live_20261202/calibrated_profile.json';
+ const savedFile=fs.existsSync(configFile)?fs.readFileSync(configFile):null;
+ const post=data=>page.request.post(base+'/api/control',{data,headers:{Origin:base}});
+ try{
+ page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base);
+ await page.waitForFunction(()=>document.querySelector('#badge').textContent==='已暂停');
+ await page.waitForFunction(()=>typeof lastImage!=='undefined'&&lastImage);
+ await page.locator('#start').click();
+ await page.waitForFunction(()=>document.querySelector('#error').textContent.includes('请先确认'));
+ const state=await (await page.request.get(base+'/api/state')).json();
+ if(state.enabled)throw Error('Recognition started without confirmation');
+ const cross=await page.request.post(base+'/api/control',{data:{action:'pause'},headers:{Origin:'https://example.com'}});
+ if(cross.status()!==403)throw Error('Cross-origin control accepted');
+ await page.locator('#calibrate-board').click();
+ await page.waitForFunction(()=>document.querySelector('#view').classList.contains('calibrating'));
+ const rect=await page.locator('#view').boundingBox();
+ await page.mouse.move(rect.x+rect.width*.2,rect.y+rect.height*.3);
+ await page.mouse.down();
+ await page.mouse.move(rect.x+rect.width*.8,rect.y+rect.height*.65,{steps:8});
+ const preview=await page.evaluate(()=>selection);
+ if(!preview||preview[2]-preview[0]<100)throw Error('No live drag rectangle');
+ await page.screenshot({path:'artifacts/mumu_live_20261202/calibration_drag.png',fullPage:true});
+ await page.mouse.up();
+ await page.waitForFunction(()=>document.querySelector('#notice').textContent.includes('棋盘位置已保存'));
+ const changed=await (await page.request.get(base+'/api/state')).json();
+ const expected=[384,324,1536,702];
+ if(!changed.profile.board.every((x,i)=>Math.abs(x-expected[i])<=2))throw Error('Scaled drag did not save correct source coordinates');
+ if(changed.enabled)throw Error('Calibration did not pause recognition');
+ await page.locator('#calibrate-bench').click();
+ await page.waitForFunction(()=>calibrating==='bench');
+ await page.locator('#view').click({position:{x:20,y:20}});
+ await page.waitForFunction(()=>document.querySelector('#calibration-hint').textContent.includes('太小'));
+ await page.keyboard.press('Escape');
+ if(await page.locator('#view').evaluate(el=>el.classList.contains('calibrating')))throw Error('Cancel did not exit calibration');
+ await page.screenshot({path:'artifacts/mumu_live_20261202/viewer_desktop.png',fullPage:true});
+ await page.setViewportSize({width:390,height:844});
+ await page.screenshot({path:'artifacts/mumu_live_20261202/viewer_mobile.png',fullPage:true});
+ if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Mobile layout overflows');
+ if(errors.length)throw Error(errors.join('\n'));
+ console.log(JSON.stringify({pageErrors:errors,liveCapture:state.ready,dragAutoSaved:true,sourceCoordinates:changed.profile.board,cancelAndTinyDrag:true,crossOriginBlocked:true,mobileOverflow:false}));
+ }finally{
+ await post({action:'profile',profile:original.profile});
+ if(savedFile)fs.writeFileSync(configFile,savedFile);
+ else if(fs.existsSync(configFile))fs.unlinkSync(configFile);
+ await browser.close();
+ }
+})().catch(e=>{console.error(e);process.exit(1)});

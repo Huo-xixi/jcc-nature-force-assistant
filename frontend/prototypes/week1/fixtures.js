@@ -78,7 +78,7 @@ globalThis.Week1Fixtures = {
       "cost": 1
     },
     {
-      "id": "s18_yorick",
+      "id": "2505",
       "name": "约里克",
       "cost": 1
     },
@@ -98,22 +98,22 @@ globalThis.Week1Fixtures = {
       "cost": 1
     },
     {
-      "id": "s18_karma",
+      "id": "1510",
       "name": "卡尔玛",
       "cost": 1
     },
     {
-      "id": "1513",
+      "id": "1506",
       "name": "阿卡丽",
       "cost": 1
     },
     {
-      "id": "s18_veigar",
+      "id": "1512",
       "name": "维迦",
       "cost": 1
     },
     {
-      "id": "s18_kobuko",
+      "id": "1503",
       "name": "可酷伯",
       "cost": 1
     }
@@ -438,7 +438,7 @@ globalThis.Week1Fixtures = {
       ],
       "champions": [
         {
-          "champion_id": "1513",
+          "champion_id": "1506",
           "position": "middle",
           "is_core": true,
           "target_star": 3,
@@ -559,7 +559,7 @@ globalThis.Week1Fixtures = {
     "4513": "索拉卡",
     "2503": "慎",
     "1507": "韦鲁斯",
-    "1513": "阿卡丽",
+    "1506": "阿卡丽",
     "1505": "卡蜜尔",
     "3505": "卡兹克",
     "3502": "费德提克",

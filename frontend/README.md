@@ -14,7 +14,7 @@ python -m http.server 4173 --bind 127.0.0.1 --directory frontend/prototypes/week
 
 浏览器访问 `http://127.0.0.1:4173`。使用后在终端按 Ctrl+C 停止。
 
-本周交付的是 HTML/CSS/JavaScript 交互原型，正式 Vue 3 + Vite + TypeScript 工程尚未初始化。截图可以真实上传并在本地预览；启动 FastAPI 后，页面会调用 `/api/v1/vision/recognize-one-cost` 识别商店中的一费卡。未启动服务时页面会明确报错，不会用模拟结果冒充真实识别；备用演示按钮仍使用固定案例。
+本周交付的是 HTML/CSS/JavaScript 交互原型，正式 Vue 3 + Vite + TypeScript 工程尚未初始化。截图可以真实上传并在本地预览；启动 FastAPI 后，页面会调用 `/api/v1/vision/recognize-shop` 识别五个商店卡位中的 1–5 费英雄，并合并响应中的完整人工修正清单。未启动服务时页面会明确报错，不会用模拟结果冒充真实识别；备用演示按钮仍使用固定案例。
 
 检查输入与确认语义：
 
